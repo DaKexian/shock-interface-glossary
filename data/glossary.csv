@@ -1,0 +1,2535 @@
+source,target,tgt_lng
+Anisotropy ratio,各向异性比,zh-CN
+Atmospheric turbulence,大气湍流,zh-CN
+Atwood number,阿特伍德数,zh-CN
+Atwood ratio,阿特伍德比,zh-CN
+Atwood-number Rayleigh Taylor mixing,阿特伍德数RT 混合,zh-CN
+Beam Plasma,束等离子体,zh-CN
+Boundary Layer Behind Shock,激波后边界层,zh-CN
+Boussinesq turbulence,布辛涅斯克湍流,zh-CN
+Cartesian velocity,笛卡尔速度,zh-CN
+Convergent Richtmyer Meshkov instability,汇聚RM 不稳定性,zh-CN
+Critical Magnetic Field,临界磁场,zh-CN
+Decaying Isotropic Turbulence,衰减各向同性湍流,zh-CN
+Deceleration-stage Rayleigh Taylor growth,减速阶段RT 增长,zh-CN
+Density evolution,密度演化,zh-CN
+Density ratio dependence,密度比依赖性,zh-CN
+Deterministic nonperiodic flow,确定性非周期流,zh-CN
+Direct-drive laser,直接驱动激光,zh-CN
+Divergent Richtmyer-Meshkov instability,发散RM 不稳定性,zh-CN
+Experimental investigation,实验研究,zh-CN
+Experimental validation,实验验证,zh-CN
+Faraday waves,法拉第波,zh-CN
+Fermi-degenerate pressure,费米简并压,zh-CN
+Fickian diffusivity,菲克扩散系数,zh-CN
+Fourier modes,傅里叶模态,zh-CN
+Grid perturbation,网格扰动,zh-CN
+Growth mechanism,增长机制,zh-CN
+HED instability,高能量密度不稳定性,zh-CN
+Helmholtz Mixing,KH 混合,zh-CN
+Helmholtz instability,KH 不稳定性,zh-CN
+High-amplitude single-mode perturbation,高幅单模扰动,zh-CN
+High-amplitude single-mode perturbation evolution,高幅单模扰动演化,zh-CN
+Hydrogen bubble,氢气泡,zh-CN
+ICF capsule,ICF 靶丸,zh-CN
+Ignition Facility ignition capsule,NIF 点火靶丸,zh-CN
+Improving the hot-spot pressure,提高热斑压力,zh-CN
+Instability of the interface,界面不稳定性,zh-CN
+Instability seeding mechanisms,不稳定性种子机制,zh-CN
+K-L turbulence,K-L湍流,zh-CN
+Kelvin Helmholtz instability,KH 不稳定性,zh-CN
+Kelvin-Helmholtz Mixing,KH 混合,zh-CN
+Key words turbulent mixing,湍流混合,zh-CN
+Kolmogorov spectrum,柯尔莫哥洛夫谱,zh-CN
+LES turbulence,大涡模拟湍流,zh-CN
+Laboratory for Laser,激光能量学实验室,zh-CN
+Laser compression,激光压缩,zh-CN
+Late-time growth rate,晚期增长率,zh-CN
+Lawson criterion,劳森判据,zh-CN
+Linear perturbation growth,线性扰动增长,zh-CN
+Los Alamos vertical shock,洛斯阿拉莫斯竖直激波管,zh-CN
+MHD shock,磁流体激波,zh-CN
+MHD waves,磁流体力学波,zh-CN
+Magneto-Rayleigh Taylor instability,磁RT 不稳定性,zh-CN
+Magnetohydrodynamic turbulence,磁流体湍流,zh-CN
+Mbar shock,兆巴激波,zh-CN
+Meshkov flows under reshock,反射激波下的RM 流动,zh-CN
+Meshkov flows with reshock,反射激波RM 流动,zh-CN
+Meshkov instability induced,RM 不稳定性诱导,zh-CN
+Meshkov instability induced flow,RM 不稳定性诱导流动,zh-CN
+Meshkov instability induced mixing,RM 不稳定性诱导混合,zh-CN
+Meshkov instability upon reshock,反射激波下的RM 不稳定性,zh-CN
+Meshkov mixing fronts,RM 混合锋面,zh-CN
+Meshkov scaling law,RM 标度律,zh-CN
+Meshkov turbulence,RM 湍流,zh-CN
+Meshkov turbulent mixing widths,RM 湍流混合宽度,zh-CN
+Meshkov-type growth,RM 型增长,zh-CN
+Modeling for Turbulent Flows,湍流模拟,zh-CN
+Multimode hydrodynamic instability,多模流体力学不稳定性,zh-CN
+Multimode hydrodynamic instability growth,多模流体力学不稳定性增长,zh-CN
+NIF capsule,NIF 靶丸,zh-CN
+Nonlinear Rayleigh Taylor instability,非线性RT 不稳定性,zh-CN
+Nonlinear saturation amplitudes,非线性饱和振幅,zh-CN
+Nova laser,诺瓦激光装置,zh-CN
+One-Dimensional Energy Spectrum,一维能谱,zh-CN
+PIV laser,PIV 激光器,zh-CN
+PIV velocity,PIV 速度,zh-CN
+PLIF flow,平面激光诱导荧光流动显示,zh-CN
+Pao spectrum,Pao谱,zh-CN
+Poisson equation for pressure,压力泊松方程,zh-CN
+Power Laser,高功率激光,zh-CN
+Power Spectrum Evolution,功率谱演化,zh-CN
+Preheating ablation,预热烧蚀,zh-CN
+RANS turbulence,RANS 湍流,zh-CN
+RM instability,RM 不稳定性,zh-CN
+RMI after reshock,反射激波后的 RM 不稳定性,zh-CN
+RMI growth,RMI 增长,zh-CN
+RMI growth rate,RMI 增长率,zh-CN
+RMI induced mixing,RMI 诱导混合,zh-CN
+RMI mixing,RMI 混合,zh-CN
+RMI mixing layer,RMI 混合层,zh-CN
+RMI perturbation,RMI 扰动,zh-CN
+RMI spike,RMI 尖钉,zh-CN
+RMI turbulence,RMI 湍流,zh-CN
+RMI with reshock,含反射激波的 RM 不稳定性,zh-CN
+RMS velocity,均方根速度,zh-CN
+RT instability,RT 不稳定性,zh-CN
+RTI flow,RTI 流动,zh-CN
+RTI growth,RT 不稳定性增长,zh-CN
+RTI growth rate,RTI 增长率,zh-CN
+RTI mixing,RT 不稳定性混合,zh-CN
+RTI mixing layer,RTI 混合层,zh-CN
+Rarefaction-driven Rayleigh Taylor instability,稀疏波驱动RT 不稳定性,zh-CN
+Rayleigh,瑞利,zh-CN
+Rayleigh Taylor,RT,zh-CN
+Rayleigh Taylor Boussinesq turbulence,RT-布辛涅斯克湍流,zh-CN
+Rayleigh Taylor RT,RT,zh-CN
+Rayleigh Taylor flows,RT 流动,zh-CN
+Rayleigh Taylor growth,RT 增长,zh-CN
+Rayleigh Taylor growth rates,RT 增长率,zh-CN
+Rayleigh Taylor instability growth,RT 不稳定性增长,zh-CN
+Rayleigh Taylor mixing,RT 混合,zh-CN
+Rayleigh Taylor mixing layer,RT 混合层,zh-CN
+Rayleigh Taylor mixing rates,RT 混合率,zh-CN
+Rayleigh Taylor modes,RT 模态,zh-CN
+Rayleigh Taylor turbulence,RT 湍流,zh-CN
+Rayleigh Taylor turbulent mixing,RT 湍流混合,zh-CN
+Rayleigh-Taylor instability,RT 不稳定性,zh-CN
+RayleighTaylor instability,RT 不稳定性,zh-CN
+RayleighTaylor mixing,RT 混合,zh-CN
+Reduced instability,不稳定性减弱,zh-CN
+Reduced mixing,混合减弱,zh-CN
+Regular shock,规则激波,zh-CN
+Reynolds-stress turbulence,雷诺应力湍流,zh-CN
+Richtmyer Meshkov RM,RM 不稳定性,zh-CN
+Richtmyer Meshkov flows,RM 流,zh-CN
+Richtmyer Meshkov fluid layer,RM 流体层,zh-CN
+Richtmyer Meshkov instability RMI,RM 不稳定性,zh-CN
+Richtmyer Meshkov instability induced,RM 不稳定性诱导,zh-CN
+Richtmyer Meshkov mixing,RM 混合,zh-CN
+Richtmyer Meshkov mixing layers,RM 混合层,zh-CN
+Richtmyer Meshkov scaling law,RM 标度律,zh-CN
+Richtmyer Meshkov turbulence,RM 湍流,zh-CN
+Richtmyer Meshkov-type growth,RM 型增长,zh-CN
+Richtmyer growth,Richtmyer 增长,zh-CN
+Richtmyer growth rate,Richtmyer增长率,zh-CN
+Richtmyer-Meshkov growth,RM 增长,zh-CN
+Richtmyer-Meshkov instability Phys,RM 不稳定性,zh-CN
+Richtmyer-Meshkov instability growth,RM 不稳定性增长,zh-CN
+Richtmyer-Meshkov instability induced flow,RM 不稳定性诱导流动,zh-CN
+Richtmyer-Meshkov instability with reshock,含反射激波的 RM 不稳定性,zh-CN
+Richtmyer-Meshkov turbulent mixing,RM 湍流混合,zh-CN
+Richtmyer–Meshkov instability,RM 不稳定性,zh-CN
+Richtmyer–Meshkov turbulence,RM 湍流,zh-CN
+Richtmyer–Meshkov turbulent layer,RM 湍流层,zh-CN
+SF interface,SF6 界面,zh-CN
+Scale invariant mixing,尺度不变混合,zh-CN
+Schneider Density ratio,密度比,zh-CN
+Secondary shock waves,反射激波,zh-CN
+Self-consistent growth,自洽增长,zh-CN
+Self-consistent growth rate,自洽增长率,zh-CN
+Smagorinsky eddy viscosity,Smagorinsky涡黏性,zh-CN
+Spectrum Evolution,谱演化,zh-CN
+TIS transmitted shock,透射激波,zh-CN
+TKE spectra,湍动能谱,zh-CN
+TKE spectrum,湍动能谱,zh-CN
+Taylor,泰勒,zh-CN
+Taylor expansion,泰勒展开,zh-CN
+Taylor growth,泰勒增长,zh-CN
+Taylor growth rates,泰勒增长率,zh-CN
+Taylor instability,泰勒不稳定性,zh-CN
+Taylor instability growth,泰勒不稳定性增长,zh-CN
+Taylor length,泰勒长度,zh-CN
+Taylor microscale,泰勒微尺度,zh-CN
+Taylor mixing layer,泰勒混合层,zh-CN
+Taylor mixing rates,RT 混合率,zh-CN
+Taylor series expansion,泰勒级数展开,zh-CN
+Taylor turbulence,RT 湍流,zh-CN
+Taylor turbulent mixing,RT 湍流混合,zh-CN
+Turbu- lent Mixing,湍流混合,zh-CN
+Turbulent Flows,湍流,zh-CN
+Turbulent Mass Flux,湍流质量通量,zh-CN
+Turbulent Reactive Flows,湍流反应流,zh-CN
+Turbulent Richtmyer Meshkov instability,湍流RM 不稳定性,zh-CN
+Turbulent mixing generated,湍流混合,zh-CN
+Turbulent mixing measurements,湍流混合测量,zh-CN
+Variable-density mixing,变密度混合,zh-CN
+Viscous Fluid Flow,粘性流体流动,zh-CN
+Viscous Rayleigh Taylor instability,黏性RT 不稳定性,zh-CN
+X-ray spectrum,X射线谱,zh-CN
+YAG laser,YAG 激光器,zh-CN
+YLF laser,YLF 激光器,zh-CN
+ablation,烧蚀,zh-CN
+ablation effect,烧蚀效应,zh-CN
+ablation front,烧蚀面,zh-CN
+ablation pressure,烧蚀压,zh-CN
+ablation rate,烧蚀速率,zh-CN
+ablation surface,烧蚀面,zh-CN
+ablation velocity,烧蚀速度,zh-CN
+ablative Rayleigh Taylor instability,烧蚀RT 不稳定性,zh-CN
+ablative Richtmyer Meshkov instability,烧蚀RM 不稳定性,zh-CN
+ablator density,烧蚀层密度,zh-CN
+ablator layer,烧蚀层,zh-CN
+abrupt transition,突变转变,zh-CN
+absolute pressure,绝对压力,zh-CN
+absolute temperature,绝对温度,zh-CN
+accelerated by shock,受激波加速,zh-CN
+accelerated by shock wave,受激波加速,zh-CN
+accelerated high-Reynolds-number flow,加速高雷诺数流动,zh-CN
+accelerated mixing,加速混合,zh-CN
+acceleration field,加速度场,zh-CN
+acceleration of compressible fluids,可压缩流体的加速,zh-CN
+acoustic effects,声学效应,zh-CN
+acoustic field,声场,zh-CN
+acoustic pressure,声压,zh-CN
+acoustic waves,声波,zh-CN
+across the interface,活跃混合,zh-CN
+active mixing,空气泡,zh-CN
+actual velocity,实际速度,zh-CN
+adverse pressure,逆压,zh-CN
+adverse pressure gradient,逆压梯度,zh-CN
+air SF interface,空气/SF6 界面,zh-CN
+air bubble,空气泡,zh-CN
+air density,空气密度,zh-CN
+air layer,空气层,zh-CN
+air outside the layer,层外空气,zh-CN
+air pressure,空气压力,zh-CN
+air shock,空气激波,zh-CN
+air uid layer,空气流体层,zh-CN
+airfoil,翼型,zh-CN
+aliasing,混叠,zh-CN
+aligned with the laser,与激光片光对齐,zh-CN
+along the contact surface,沿接触面,zh-CN
+along the cylinder surface,沿柱面,zh-CN
+along the interface,沿界面,zh-CN
+along the shock front,沿激波阵面,zh-CN
+along the surface,沿表面,zh-CN
+ambient pressure,环境压力,zh-CN
+ambient temperature,环境温度,zh-CN
+amplitude,振幅,zh-CN
+amplitude development,振幅发展,zh-CN
+amplitude effect,振幅效应,zh-CN
+amplitude evolution,振幅演化,zh-CN
+amplitude growth,振幅增长,zh-CN
+amplitude growth rate,振幅增长率,zh-CN
+amplitude perturbations,振幅扰动,zh-CN
+amplitude ratio,振幅比,zh-CN
+amplitude versus time,振幅随时间变化,zh-CN
+amplitude-to-wavelength ratio,振幅波长比,zh-CN
+analytical growth,解析增长,zh-CN
+analytical growth rate,解析增长率,zh-CN
+analytical model,解析模型,zh-CN
+angular velocity,角速度,zh-CN
+anisotropic turbulence,各向异性湍流,zh-CN
+anisotropy,各向异性,zh-CN
+annular diaphragmless shock,环形无膜激波管,zh-CN
+annular shock,环形激波,zh-CN
+annular shock tube Shock,环形激波管,zh-CN
+annular vertical diaphragmless shock,环形竖直无膜激波管,zh-CN
+applied magnetic field,外加磁场,zh-CN
+arbitrary density,任意密度,zh-CN
+arbitrary density profile,任意密度剖面,zh-CN
+arbitrary density ratio,任意密度比,zh-CN
+area ratio,面积比,zh-CN
+areal density,面密度,zh-CN
+areal-density-perturbation growth,面密度扰动增长,zh-CN
+artificial viscosity,人工粘性,zh-CN
+aspect ratio,长宽比,zh-CN
+astrophysical plasma,天体物理等离子体,zh-CN
+asymmetric spike,非对称尖钉,zh-CN
+asymptotic bubble,渐近气泡,zh-CN
+asymptotic bubble velocity,渐近气泡速度,zh-CN
+asymptotic growth,渐近增长,zh-CN
+asymptotic growth rate,渐近增长率,zh-CN
+asymptotic linear growth,渐近线性增长,zh-CN
+asymptotic spike,渐近尖钉,zh-CN
+asymptotic spike velocity,渐近尖钉速度,zh-CN
+asymptotic velocity,渐近速度,zh-CN
+atmospheric boundary layer,大气边界层,zh-CN
+atmospheric pressure,大气压,zh-CN
+atmospheric temperature,大气温度,zh-CN
+atomic mixing,原子混合,zh-CN
+autocorrelation,相关函数,zh-CN
+average amplitude,平均振幅,zh-CN
+average density,平均密度,zh-CN
+average growth,平均增长,zh-CN
+average mixing,平均混合,zh-CN
+average pressure,平均压力,zh-CN
+average spectra,平均谱,zh-CN
+average spectrum,平均谱,zh-CN
+average velocity,平均速度,zh-CN
+averaged spectrum,平均谱,zh-CN
+averaged streamwise velocity,平均流向速度,zh-CN
+averaged velocity,平均速度,zh-CN
+axial field,轴向磁场,zh-CN
+axial magnetic field,轴向磁场,zh-CN
+axial velocity,轴向速度,zh-CN
+axisymmetric,轴对称,zh-CN
+azimuthal magnetic field,角向磁场,zh-CN
+azimuthal mode,方位角模,zh-CN
+background flow,背景流动,zh-CN
+baroclinic,斜压,zh-CN
+baroclinic effect,斜压效应,zh-CN
+baroclinic mechanism,斜压机制,zh-CN
+baroclinic vorticity,斜压涡量,zh-CN
+basic mode,基模,zh-CN
+behind shock,激波后,zh-CN
+behind the incident shock,入射激波后,zh-CN
+behind the rippled shock,波纹激波后方,zh-CN
+behind the shock,激波后,zh-CN
+behind the shock front,激波阵面后,zh-CN
+behind the shock wave,激波后,zh-CN
+behind the transmitted shock,透射激波后,zh-CN
+beyond the linear regime,超出线性区,zh-CN
+binding energy,结合能,zh-CN
+blackbody,黑体,zh-CN
+blast waves,爆炸波,zh-CN
+body past which the flow takes place,被绕流物体,zh-CN
+bottom surface,底面,zh-CN
+boundary,边界,zh-CN
+boundary condition,边界条件,zh-CN
+boundary conditions,边界条件,zh-CN
+boundary layer,边界层,zh-CN
+boundary layer effects,边界层效应,zh-CN
+boundary layer thickness,边界层厚度,zh-CN
+boundary-layer flow,边界层流动,zh-CN
+boundary-layer transition,边界层转捩,zh-CN
+bounding surface,边界面,zh-CN
+bremsstrahlung,致辐射,zh-CN
+broad spectrum,宽谱,zh-CN
+broadband perturbation,宽谱扰动,zh-CN
+broadband spectrum,宽带谱,zh-CN
+bubble,气泡,zh-CN
+bubble amplitude,气泡振幅,zh-CN
+bubble curvature,气泡曲率,zh-CN
+bubble development,气泡发展,zh-CN
+bubble evolution,气泡演化,zh-CN
+bubble front,气泡前沿,zh-CN
+bubble growth,气泡增长,zh-CN
+bubble growth rate,气泡增长率,zh-CN
+bubble region,气泡区,zh-CN
+bubble size,气泡尺寸,zh-CN
+bubble spike,气泡-尖钉,zh-CN
+bubble structures,气泡结构,zh-CN
+bubble surface,气泡表面,zh-CN
+bubble velocity,气泡速度,zh-CN
+bubble width,气泡宽度,zh-CN
+buffer layer,缓冲层,zh-CN
+bulk velocity,整体速度,zh-CN
+bulk viscosity,体积粘性,zh-CN
+buoyancy,浮力,zh-CN
+buoyancy-driven mixing,浮力驱动混合,zh-CN
+buoyancy-driven turbulence,浮力驱动湍流,zh-CN
+burning plasma,燃烧等离子体,zh-CN
+burning plasma regime,燃烧等离子体区,zh-CN
+called the overlap region,重叠区,zh-CN
+capillary pressure,毛细压力,zh-CN
+capillary waves,毛细波,zh-CN
+capsule,靶丸,zh-CN
+capsule implosion,靶丸内爆,zh-CN
+capsule size,靶丸尺寸,zh-CN
+capsule surface,靶丸表面,zh-CN
+capture shocks,捕捉激波,zh-CN
+cascade,级联,zh-CN
+cauchy product,柯西乘积,zh-CN
+cavitation bubble,空化气泡,zh-CN
+central limit theorem,中心极限定理,zh-CN
+central region,中心区域,zh-CN
+channel,槽道,zh-CN
+channel flow,槽道流,zh-CN
+characteristic bubble,特征气泡,zh-CN
+characteristic flow,特征流动,zh-CN
+characteristic function,特征函数,zh-CN
+characteristic temperature,特征温度,zh-CN
+characteristic time scale,特征时间尺度,zh-CN
+characteristic velocity,特征速度,zh-CN
+characteristics,特征线,zh-CN
+chord,弦长,zh-CN
+circular region,圆形区域,zh-CN
+circular shock,圆形激波,zh-CN
+classical Rayleigh Taylor instability,经典RT 不稳定性,zh-CN
+classical Rayleigh–Taylor,经典RT,zh-CN
+classical growth,经典增长,zh-CN
+classical growth rate,经典增长率,zh-CN
+closure problem,封闭问题,zh-CN
+cloud-crushing interactions,云团破碎中的相互作用,zh-CN
+coaxial shock,同轴激波,zh-CN
+coefficient,系数,zh-CN
+coherent structures,相干结构,zh-CN
+commutation,交换性,zh-CN
+comoving frame,本征参考系,zh-CN
+compensated,补偿,zh-CN
+compensated spectra,补偿谱,zh-CN
+complex conjugate,复共轭,zh-CN
+complex flow,复杂流动,zh-CN
+complex initial perturbation,复杂初始扰动,zh-CN
+complex shock,复杂激波,zh-CN
+compressed amplitude,压缩振幅,zh-CN
+compressibility,可压缩性,zh-CN
+compressibility effects,可压缩性效应,zh-CN
+compressible,可压缩,zh-CN
+compressible Richtmyer Meshkov instability,可压缩RM 不稳定性,zh-CN
+compressible effects,可压缩效应,zh-CN
+compressible flow,可压缩流动,zh-CN
+compressible fluid,可压缩流体,zh-CN
+compressible fluids,可压缩流体,zh-CN
+compressible mixing,可压缩混合,zh-CN
+compressible multicomponent flows,可压缩多组分流动,zh-CN
+compressible plasma,可压缩等离子体,zh-CN
+compressible regime,可压缩区,zh-CN
+compressible turbulence,可压缩湍流,zh-CN
+compressible turbulent,可压缩湍流,zh-CN
+compressible turbulent flows,可压缩湍流,zh-CN
+compressible turbulent mixing,可压缩湍流混合,zh-CN
+compressible uids,可压缩流体,zh-CN
+compressible waves,可压缩波,zh-CN
+compression ratio,压缩比,zh-CN
+compression region,压缩区,zh-CN
+compression waves,压缩波,zh-CN
+computational fluid dynamics,计算流体力学,zh-CN
+computed growth,计算增长率,zh-CN
+concentration field,浓度场,zh-CN
+condition for reshock,反射激波条件,zh-CN
+conditional,条件的,zh-CN
+conditional probability density,条件概率密度,zh-CN
+conditions on turbulent mixing,湍流混合条件,zh-CN
+configuration,波系结构,zh-CN
+confinement fusion ICF,惯性约束聚变,zh-CN
+confinement fusion capsule,约束聚变靶丸,zh-CN
+constant,恒定,zh-CN
+constant density,常密度,zh-CN
+constant growth,恒定增长,zh-CN
+constant growth rate,恒定增长率,zh-CN
+constant pressure,定压,zh-CN
+constant shock,恒定激波,zh-CN
+constant temperature,恒定温度,zh-CN
+constant velocity,恒定速度,zh-CN
+constant-density flow,常密度流动,zh-CN
+contact,接触,zh-CN
+contact surface,接触面,zh-CN
+contiguous density,连续密度,zh-CN
+contiguous density gradients,连续密度梯度,zh-CN
+continued growth,持续增长,zh-CN
+continuity equation,连续性方程,zh-CN
+continuous density,连续密度,zh-CN
+continuous interface,连续界面,zh-CN
+continuous pressure perturbations,连续压力扰动,zh-CN
+continuous transition,连续过渡,zh-CN
+continuum,连续能区,zh-CN
+continuum lowering,连续能区下降,zh-CN
+convected quantities like temperature,对流输运量,zh-CN
+convection velocity,对流速度,zh-CN
+convective,输运,zh-CN
+convective instability,对流不稳定性,zh-CN
+convective velocity,对流速度,zh-CN
+convergence,收敛,zh-CN
+convergence effects,会聚效应,zh-CN
+convergence rate,收敛速率,zh-CN
+convergence ratio,收缩比,zh-CN
+convergence zones,收敛区,zh-CN
+convergent shock,会聚激波,zh-CN
+convergent shock wave,会聚激波,zh-CN
+converging Richtmyer Meshkov instability,汇聚RM 不稳定性,zh-CN
+converging cylindrical shock,会聚柱面激波,zh-CN
+converging cylindrical shock waves,会聚柱面激波,zh-CN
+converging diffracted shock,会聚衍射激波,zh-CN
+converging shock,汇聚激波,zh-CN
+converging shock wave,会聚激波,zh-CN
+converging waves,会聚波,zh-CN
+convolution theorem,卷积定理,zh-CN
+copropagating shocks,同向传播激波,zh-CN
+core region,核心区,zh-CN
+coronal equilibrium,日冕平衡,zh-CN
+corrected spectrum,修正谱,zh-CN
+correlation,相关,zh-CN
+correlation between density,密度相关,zh-CN
+correlation coefficient,相关系数,zh-CN
+correlation length,相关长度,zh-CN
+correlation signal-to-noise ratio,相关信噪比,zh-CN
+correlation tensor,相关张量,zh-CN
+corrsin parameter,Corrsin参数,zh-CN
+corrugation amplitude,波纹振幅,zh-CN
+coulomb explosion,库仑爆炸,zh-CN
+covid-19,2019冠状病毒病,zh-CN
+create vorticity,产生涡量,zh-CN
+crest region,波峰区,zh-CN
+criterion,判据,zh-CN
+criterion for mixing,混合转捩判据,zh-CN
+criterion for mixing transition,混合转捩判据,zh-CN
+critical,临界,zh-CN
+critical density,临界密度,zh-CN
+critical surface,临界面,zh-CN
+cross section of the pipe,管道横截面,zh-CN
+cross-correlation peak ratio,互相关峰值比,zh-CN
+cross-section shock,大截面激波,zh-CN
+cross-sectional,横截面的,zh-CN
+cross-sectional area,横截面积,zh-CN
+cross-stream,横向,zh-CN
+cross-stream velocity,横向速度,zh-CN
+curvature,曲率,zh-CN
+curved shock,弯曲激波,zh-CN
+curved surface,曲面,zh-CN
+cylinder,圆柱,zh-CN
+cylinder surface,圆柱表面,zh-CN
+cylindrical Richtmyer-Meshkov instability,柱形RM 不稳定性,zh-CN
+cylindrical bubble,柱状气泡,zh-CN
+cylindrical convergent shock,柱形汇聚激波,zh-CN
+cylindrical converging shock,柱形会聚激波,zh-CN
+cylindrical converging shock waves,柱形会聚激波,zh-CN
+cylindrical hohlraum,柱形黑腔,zh-CN
+cylindrical shock,柱面激波,zh-CN
+cylindrical shock front,柱形激波阵面,zh-CN
+cylindrical shock waves,柱面激波,zh-CN
+cylindrical surface,柱面,zh-CN
+dealiasing,去混叠,zh-CN
+debye length,德拜长度,zh-CN
+decay,衰减,zh-CN
+decaying homogeneous isotropic turbulence,衰减均匀各向同性湍流,zh-CN
+decaying turbulence,衰减湍流,zh-CN
+decomposition,分解,zh-CN
+decreased mixing,混合减弱,zh-CN
+defect growth,缺陷增长,zh-CN
+deflagration-to-detonation transition,爆燃转爆轰,zh-CN
+deformation,变形,zh-CN
+deformed shock,变形激波,zh-CN
+deformed shock wave,变形激波,zh-CN
+degree of mixing,混合程度,zh-CN
+delay,延迟,zh-CN
+dense plasma,稠密等离子体,zh-CN
+density,密度,zh-CN
+density effects,密度效应,zh-CN
+density field,密度场,zh-CN
+density gradient,密度梯度,zh-CN
+density gradients,密度梯度,zh-CN
+density mixing,密度混合,zh-CN
+density perturbations,密度扰动,zh-CN
+density pro,密度剖面,zh-CN
+density profile,密度剖面,zh-CN
+density ratio,密度比,zh-CN
+density structure,密度结构,zh-CN
+density transition,密度过渡,zh-CN
+density transition layer,密度过渡层,zh-CN
+density turbulence,密度湍流,zh-CN
+deposited vorticity,沉积涡量,zh-CN
+depositing vorticity,涡量沉积,zh-CN
+deposits baroclinic vorticity,沉积斜压涡量,zh-CN
+deposits vorticity,沉积涡量,zh-CN
+derivative,导数,zh-CN
+detonation front,爆轰波阵面,zh-CN
+detonation transition,转爆轰,zh-CN
+detonation wave,爆轰波,zh-CN
+developed channel flow,充分发展槽道流,zh-CN
+developed turbulence,充分发展湍流,zh-CN
+developed turbulent flow,充分发展湍流流,zh-CN
+developing Richtmyer-Meshkov turbulence,发展中的RM 湍流,zh-CN
+developing mixing,发展中混合,zh-CN
+developing mixing layers,发展中混合层,zh-CN
+development after reshock,反射激波后的发展,zh-CN
+diaphragm,膜片,zh-CN
+diaphragm rupture pressure,膜片破裂压力,zh-CN
+diaphragmless shock,无膜激波,zh-CN
+diaphragmless shock tube,无膜激波管,zh-CN
+differing density,不同密度,zh-CN
+diffracted convergent shock,绕射会聚激波,zh-CN
+diffracted shock,绕射激波,zh-CN
+diffuse interface,扩散界面,zh-CN
+diffusion coefficient,扩散系数,zh-CN
+diffusion layer,扩散层,zh-CN
+diffusivity,扩散率,zh-CN
+diffusivity of turbulence,湍流的扩散,zh-CN
+dimensional,度量纲的,zh-CN
+dimensionless amplitude,无量纲振幅,zh-CN
+dimensionless amplitude growth,无量纲振幅增长,zh-CN
+dimensionless perturbation,无量纲扰动,zh-CN
+dimensionless pressure,无量纲压力,zh-CN
+dimensionless ratio,无量纲比值,zh-CN
+direct laser irradiation,激光束直接辐照,zh-CN
+direct numerical,直接数值,zh-CN
+direct numerical simulation,直接数值模拟,zh-CN
+direct numerical simulations,直接数值模拟,zh-CN
+direction of flow,流动方向,zh-CN
+discontinuity,间断,zh-CN
+discrete,离散,zh-CN
+discrete conservation,离散守恒,zh-CN
+discrete convolution,离散卷积,zh-CN
+discrete cross-correlation,离散互相关,zh-CN
+discrete spectrum,离散谱,zh-CN
+dispersion,离散,zh-CN
+displacement thickness,位移厚度,zh-CN
+dissipation,耗散,zh-CN
+dissipation rate,耗散率,zh-CN
+dissipation spectra,耗散谱,zh-CN
+dissipation spectrum,耗散谱,zh-CN
+distorted shock,畸变激波,zh-CN
+disturbance amplitude,扰动振幅,zh-CN
+disturbance growth,扰动增长,zh-CN
+disturbance waves,扰动波,zh-CN
+disturbed shock,扰动激波,zh-CN
+disturbed shock waves,受扰动激波,zh-CN
+disturbed transmitted shock,受扰透射激波,zh-CN
+divergent shock,发散激波,zh-CN
+diverging laser,发散激光,zh-CN
+diverging shock,发散激波,zh-CN
+dominant mode,主导模态,zh-CN
+dominant perturbation,主导扰动,zh-CN
+dominant velocity,主导速度,zh-CN
+dominant wavelength,主导波长,zh-CN
+double shell capsule,双壳靶丸,zh-CN
+double shock,双激波,zh-CN
+downstream velocity,下游速度,zh-CN
+drag,阻力,zh-CN
+drag coefficient,阻力系数,zh-CN
+drift velocity,漂移速度,zh-CN
+drive double shell capsule,驱动双壳层靶丸,zh-CN
+drive laser,驱动激光,zh-CN
+drive pressure,驱动压力,zh-CN
+drive shock,驱动激波,zh-CN
+drive the capsule,驱动靶丸,zh-CN
+drive the instability,驱动不稳定性,zh-CN
+driven instability,驱动不稳定性,zh-CN
+driven layered capsule,驱动分层靶丸,zh-CN
+driven mixing,驱动混合,zh-CN
+driven shocks,驱动激波,zh-CN
+driver pressure,驱动压力,zh-CN
+driver shock,驱动激波,zh-CN
+driving pressure,驱动压力,zh-CN
+droplets,液滴,zh-CN
+dual driver vertical shock,双驱动竖直激波管,zh-CN
+dyadic notation,并矢记号,zh-CN
+dynamic hohlraum,动力黑腔,zh-CN
+dynamic pressure,动压,zh-CN
+dynamic subgrid-scale eddy viscosity,动态亚格子涡黏性,zh-CN
+dynamic viscosity,动力黏度,zh-CN
+dynamics theory,动力学理论,zh-CN
+ected rarefaction,反射稀疏波,zh-CN
+ected shock,反射激波,zh-CN
+ected shock wave,反射激波,zh-CN
+ected transmitted shock,反射透射激波,zh-CN
+eddies,涡旋,zh-CN
+eddy diffusivity,涡扩散系数,zh-CN
+eddy simulation,涡模拟,zh-CN
+eddy size,涡尺度,zh-CN
+eddy viscosity,涡黏性,zh-CN
+eddy viscosity model,涡黏性模型,zh-CN
+effective diffusivity,有效扩散率,zh-CN
+effects,效应,zh-CN
+efficient mixing,高效混合,zh-CN
+ejections,喷射,zh-CN
+electric field,电场,zh-CN
+electron heat transport,电子热输运,zh-CN
+electron-ion coupling in shocks,激波中电子与离子的耦合,zh-CN
+electrostatic ion acceleration,离子静电加速,zh-CN
+elevated temperature,升高温度,zh-CN
+eliminating reverberating waves,消除往复波,zh-CN
+energetic electrons,高能电子,zh-CN
+energetics,能量特性,zh-CN
+energy,能量,zh-CN
+energy budget,能量收支,zh-CN
+energy cascade,能量级串,zh-CN
+energy conservation,能量守恒,zh-CN
+energy density,能量密度,zh-CN
+energy spectra,能谱,zh-CN
+energy spectrum,能谱,zh-CN
+energy spectrum time evolution,能谱时间演化,zh-CN
+energy transfer,能量传递,zh-CN
+enhanced growth,增强增长,zh-CN
+enhanced mixing,增强混合,zh-CN
+enhances mixing,增强混合,zh-CN
+enhances the mixing,增强混合,zh-CN
+enhancing mixing,增强混合,zh-CN
+ensemble,系综,zh-CN
+enstrophy spectrum,拟能谱,zh-CN
+ensuing mixing,后续混合,zh-CN
+ensuing mixing layer,后续混合层,zh-CN
+entire region,整个区域,zh-CN
+entrainment,卷吸,zh-CN
+equations,方程（组）,zh-CN
+equations for variable-density turbulence,变密度湍流方程,zh-CN
+equations of fluid dynamics,流体动力学方程,zh-CN
+equations of motion of a viscous fluid,黏性流体运动方程,zh-CN
+equations of state,物态方程,zh-CN
+equilibration zone,均衡区,zh-CN
+equilibrium,平衡,zh-CN
+ergodicity,各态历经性,zh-CN
+euler equations,欧拉方程组,zh-CN
+eulerian,欧拉,zh-CN
+eulerian velocity,欧拉速度,zh-CN
+evaluate mixing,评估混合,zh-CN
+even after reshock,即使在反射激波之后,zh-CN
+evident instability,明显不稳定性,zh-CN
+evolution of the mixing,混合演化,zh-CN
+evolution under steady shock,定常激波下的演化,zh-CN
+evolving turbulent mixing,演化湍流混合,zh-CN
+evolving turbulent mixing layer,演化中的湍流混合层,zh-CN
+excimer laser,准分子激光,zh-CN
+excited states,激发态,zh-CN
+existing vorticity,已有涡量,zh-CN
+exit velocity,出口速度,zh-CN
+expanding shock,膨胀激波,zh-CN
+expansion waves,稀疏波,zh-CN
+experiment,实验,zh-CN
+experimental,实验,zh-CN
+experimental astrophysics,实验天体物理学,zh-CN
+experimental data,实验数据,zh-CN
+experimental measurements,实验测量,zh-CN
+experimental observations,实验观测,zh-CN
+experimental setup,实验装置,zh-CN
+experimentally,实验,zh-CN
+explicit,显式的,zh-CN
+exponential density,指数密度,zh-CN
+exponential growth,指数增长,zh-CN
+exponential growth rate,指数增长率,zh-CN
+expression for the growth,增长率表达式,zh-CN
+expression for the pressure,压力表达式,zh-CN
+expression for the velocity,速度表达式,zh-CN
+extensive mixing,广泛混合,zh-CN
+external aerodynamic flows,外部气动流动,zh-CN
+external magnetic field,外加磁场,zh-CN
+external pressure,外压,zh-CN
+factor,因子,zh-CN
+far field,远场,zh-CN
+far wake,远尾迹,zh-CN
+fast fourier transform,快速傅里叶变换,zh-CN
+fast ignition,快点火,zh-CN
+fast shock,快激波,zh-CN
+faster growth,更快的增长,zh-CN
+favre,Favre平均,zh-CN
+favre averaging,Favre平均（密度加权平均）,zh-CN
+fermi degenerate,费米的简并,zh-CN
+field evolution,场演化,zh-CN
+figures,示意图,zh-CN
+filter width,滤波宽度,zh-CN
+filtered,滤波后的,zh-CN
+filtered velocity,滤波速度,zh-CN
+filtered velocity field,滤波速度场,zh-CN
+filtering,滤波,zh-CN
+fine-scale mixing,细尺度混合,zh-CN
+finger growth,指状生长,zh-CN
+finite amplitude,有限振幅,zh-CN
+finite density,有限密度,zh-CN
+finite-thickness fluid layers,有限厚度流体层,zh-CN
+first mode,一阶模态,zh-CN
+first shock,第一道激波,zh-CN
+first shock wave,第一道激波,zh-CN
+flame front,火焰阵面,zh-CN
+flame fronts,火焰前锋,zh-CN
+flow field,流场,zh-CN
+flow in a pipe,管内流动,zh-CN
+flow mixing,流动混合,zh-CN
+flow past bodies,绕流物体,zh-CN
+flow pattern,流动图像,zh-CN
+flow turbulence,流动湍流,zh-CN
+flow velocity,流速,zh-CN
+flow visualization,流动显示,zh-CN
+flows under reshock,反射激波条件下的流动,zh-CN
+flows with reshock,含反射激波的流动,zh-CN
+flows with shocks,含激波流动,zh-CN
+fluctuating velocity,脉动速度,zh-CN
+fluctuating velocity field,脉动速度场,zh-CN
+fluctuation spectrum,脉动谱,zh-CN
+fluctuations,脉动,zh-CN
+fluid at rest,静止流体,zh-CN
+fluid density,流体密度,zh-CN
+fluid dynamics,流体动力学,zh-CN
+fluid element,流体微元,zh-CN
+fluid instability,流体不稳定性,zh-CN
+fluid layer,流体层,zh-CN
+fluid layer after reshock,反射激波后的流体层,zh-CN
+fluid layers,流体层,zh-CN
+fluid mass,流体质量,zh-CN
+fluid mixing,流体混合,zh-CN
+fluid motion,流体运动,zh-CN
+fluid of variable density,变密度流体,zh-CN
+fluid parcel,流体微团,zh-CN
+fluid particle,流体质点,zh-CN
+fluid turbulence,流体湍流,zh-CN
+fluid velocity,流体速度,zh-CN
+fluid viscosity,流体黏度,zh-CN
+fluids with surface tension,含表面张力的流体,zh-CN
+fluorescence PLIF,平面激光诱导荧光,zh-CN
+foam density,泡沫密度,zh-CN
+foam layer,泡沫层,zh-CN
+foot shock,足部激波,zh-CN
+forced homogeneous isotropic turbulence,强迫均匀各向同性湍流,zh-CN
+forms of the convective term,对流项的形式,zh-CN
+fourier analysis,傅里叶分析,zh-CN
+fourier coefficient,傅里叶系数,zh-CN
+fourier integral,傅里叶积分,zh-CN
+fourier series,傅里叶级数,zh-CN
+fourier space,傅里叶空间,zh-CN
+fourier transform,傅里叶变换,zh-CN
+fourier transform pair,傅里叶变换对,zh-CN
+free shear layers,自由剪切层,zh-CN
+free stream velocity,自由流速度,zh-CN
+free surface,自由面,zh-CN
+free-shear flows,自由剪切流,zh-CN
+freestream pressure,自由流压力,zh-CN
+freestream turbulence,自由来流湍流,zh-CN
+freestream velocity,自由流速度,zh-CN
+frequency spectra,频谱,zh-CN
+friction,摩擦,zh-CN
+friction velocity,摩擦速度,zh-CN
+front growth,前沿增长,zh-CN
+front instability,前沿不稳定性,zh-CN
+frozen turbulence hypothesis,冻结湍流假设,zh-CN
+fuel capsule,燃料靶丸,zh-CN
+fuel density,燃料密度,zh-CN
+fuel layer,燃料层,zh-CN
+fuel pressure,燃料压力,zh-CN
+fuel region,燃料区,zh-CN
+fuel temperature,燃料温度,zh-CN
+full spectrum,全谱,zh-CN
+fully developed turbulence,充分发展湍流,zh-CN
+function,函数,zh-CN
+fundamental mode,基模,zh-CN
+fusion ICF,惯性约束聚变,zh-CN
+fusion capsule,聚变靶丸,zh-CN
+galilean invariance,伽利略不变性,zh-CN
+gas Shock,气体激波,zh-CN
+gas bubble,气泡,zh-CN
+gas density,气体密度,zh-CN
+gas dynamics,气体动力学,zh-CN
+gas dynamics theory,气体动力学理论,zh-CN
+gas flow,气流,zh-CN
+gas interface,气体界面,zh-CN
+gas layer,气体层,zh-CN
+gas layer evolution,气体层演化,zh-CN
+gas pressure,气体压强,zh-CN
+gas region,气体区,zh-CN
+gas velocity,气体速度,zh-CN
+gas viscosity,气体黏度,zh-CN
+gas-curtain turbulence,气帘湍流,zh-CN
+gaseous mixing,气体混合,zh-CN
+gaussian,高斯,zh-CN
+gaussian beam,高斯光束,zh-CN
+gaussian filter,高斯滤波器,zh-CN
+generate converging shock waves,会聚激波,zh-CN
+generate shock,产生激波,zh-CN
+generated shock,产生的激波,zh-CN
+generated turbulence,生成湍流,zh-CN
+generated vorticity,生成涡量,zh-CN
+geometrical acoustics,几何声学,zh-CN
+geometrical convergence effect,几何收敛效应,zh-CN
+geometrical shock,几何激波,zh-CN
+global mixing,全局混合,zh-CN
+gold hohlraum,金黑腔,zh-CN
+governing equations,控制方程,zh-CN
+gradient,梯度,zh-CN
+gradient boundary,梯度边界,zh-CN
+gradient effect,梯度效应,zh-CN
+gradient scale lengths,梯度标长,zh-CN
+gradients,梯度,zh-CN
+gravitational field,重力场,zh-CN
+gravitational instability,重力不稳定性,zh-CN
+gravity field,重力场,zh-CN
+gravity waves,重力波,zh-CN
+greater amplitude,较大振幅,zh-CN
+grid resolution,网格分辨率,zh-CN
+grid size,网格尺寸,zh-CN
+grid turbulence,格栅湍流,zh-CN
+grid-generated turbulence,格栅湍流,zh-CN
+grid-point requirements,网格点需求,zh-CN
+ground state,基态,zh-CN
+growing instability,增长的不稳定性,zh-CN
+growing mixing,增长中的混合,zh-CN
+growing mixing layer,增长中的混合层,zh-CN
+growing modes,增长模态,zh-CN
+growth,增长,zh-CN
+growth after reshock,反射激波后增长,zh-CN
+growth amplitude,增长振幅,zh-CN
+growth behavior,增长行为,zh-CN
+growth directions,增长方向,zh-CN
+growth law,增长律,zh-CN
+growth of the mixing,混合区增长,zh-CN
+growth patterns,增长模式,zh-CN
+growth phase,增长阶段,zh-CN
+growth rate,增长率,zh-CN
+growth rate after reshock,反射激波后增长率,zh-CN
+growth regime,增长阶段,zh-CN
+growth transition,增长转变,zh-CN
+growth velocity,增长速率,zh-CN
+growth with time,随时间增长,zh-CN
+growth-rate parameter,增长率参数,zh-CN
+hairpin vortices,发卡涡,zh-CN
+half peak-to-valley amplitude,半峰谷振幅,zh-CN
+half the wavelength,半波长,zh-CN
+half wavelength,半波长,zh-CN
+hann window,汉宁窗,zh-CN
+harmonic generation,谐波的产生,zh-CN
+harmonics modes,谐波模态,zh-CN
+heat conduction,热传导,zh-CN
+heat flux,热通量,zh-CN
+heat ratio,比热比,zh-CN
+heat transfer,传热,zh-CN
+heavy fluid layers,重流体层,zh-CN
+heavy gas layer,重气体层,zh-CN
+heavy gas layer evolution,重气体层演化,zh-CN
+heavy layer,重流体层,zh-CN
+heavy-to-light shock,重到轻激波,zh-CN
+helicity,螺旋度,zh-CN
+helium layer,氦层,zh-CN
+helmholtz free energy,自由能,zh-CN
+high-Reynolds number isotropic turbulence,高雷诺数各向同性湍流,zh-CN
+high-Reynolds-number flow,高雷诺数流动,zh-CN
+high-adiabat ICF capsule,高绝热ICF 靶丸,zh-CN
+high-energy density,高能量密度,zh-CN
+high-energy-density mixing,高能量密度混合,zh-CN
+high-energy-density mixing layer,高能量密度混合层,zh-CN
+high-energy-density plasma,高能量密度等离子体,zh-CN
+high-foot high-adiabat ICF capsule,高脚高绝热ICF 靶丸,zh-CN
+high-intensity laser,高强度激光,zh-CN
+high-power laser,高功率激光,zh-CN
+high-pressure region,高压区,zh-CN
+high-speed laser,高速激光,zh-CN
+higher ablation,更高的烧蚀,zh-CN
+higher ablation velocity,更高烧蚀速度,zh-CN
+higher density,较高密度,zh-CN
+higher growth rate,更高增长率,zh-CN
+higher modes,高阶模态,zh-CN
+higher pressure,较高压力,zh-CN
+higher temperature,较高温度,zh-CN
+higher velocity,更高速度,zh-CN
+higher-order,高阶,zh-CN
+hinze scale,Hinze尺度,zh-CN
+hohlraum,黑腔,zh-CN
+hohlraums,黑腔,zh-CN
+hole drilling,钻孔现象,zh-CN
+homogeneous,均匀,zh-CN
+homogeneous decaying turbulence,均匀衰减湍流,zh-CN
+homogeneous isotropic turbulence,均匀各向同性湍流,zh-CN
+homogeneous shear turbulence,均匀剪切湍流,zh-CN
+homogeneous turbulence,均匀湍流,zh-CN
+homogeneous turbulent flows,均匀湍流,zh-CN
+homogeneous turbulent shear flow,均匀湍流剪切流,zh-CN
+homogeneous two-dimensional turbulence,均匀二维湍流,zh-CN
+homogeneous variable density,均匀变密度,zh-CN
+homogeneous variable density turbulence,均匀变密度湍流,zh-CN
+horizontal layer,水平层,zh-CN
+horizontal shock,水平激波,zh-CN
+horizontal velocity,水平速度,zh-CN
+hot bubble,热气泡,zh-CN
+hot spot pressure,热斑压力,zh-CN
+hot-spot ignition,热点处点火,zh-CN
+hugoniot,冲击绝热线,zh-CN
+hydrodynamic instabilities growth,流体力学不稳定性增长,zh-CN
+hydrodynamic instability,流体力学不稳定性,zh-CN
+hydrodynamic instability growth,流体力学不稳定性增长,zh-CN
+hydrodynamic mixing,流体动力学混合,zh-CN
+hydrostatic pressure,静水压强,zh-CN
+hypersonic flow,高超声速流动,zh-CN
+hypervelocity mixing,超高速混合,zh-CN
+ice layer,冰层,zh-CN
+ideal fluid,理想流体,zh-CN
+ideal fluids,理想流体,zh-CN
+ignition capsule,点火靶丸,zh-CN
+ignition criterion,点火判据,zh-CN
+image velocimetry PIV,粒子图像测速,zh-CN
+impact the amplitude,影响振幅,zh-CN
+impedance matching,阻抗匹配,zh-CN
+imploding capsule,内爆靶丸,zh-CN
+imploding shock,内爆激波,zh-CN
+implosion,内爆,zh-CN
+implosion structure,内爆结构,zh-CN
+implosion velocity,内爆速度,zh-CN
+imposed magnetic fields,外加磁场,zh-CN
+imposed random initial perturbation,预设随机初始扰动,zh-CN
+imposed velocity,外加速度,zh-CN
+impulsive growth,脉冲增长,zh-CN
+impulsive growth rate,脉冲增长率,zh-CN
+impulsive model,脉冲模型,zh-CN
+incident,人射,zh-CN
+incident converging shock,入射会聚激波,zh-CN
+incident cylindrical shock,入射柱面激波,zh-CN
+incident laser,入射激光,zh-CN
+incident planar shock,入射平面激波,zh-CN
+incident planar shock wave,入射平面激波,zh-CN
+incident rippled shock,入射波纹激波,zh-CN
+incident shock,入射激波,zh-CN
+incident shock Mach,入射激波马赫数,zh-CN
+incident shock front,入射激波阵面,zh-CN
+incident shock wave,入射激波,zh-CN
+incipient gas-curtain turbulence,初期气帘湍流,zh-CN
+inclined perturbation,倾斜扰动,zh-CN
+inclined shock,斜激波,zh-CN
+incoming shock,入射激波,zh-CN
+incompressible Rayleigh-Taylor instability,不可压缩RT 不稳定性,zh-CN
+incompressible Rayleigh-Taylor instability growth,不可压缩RT 不稳定性增长,zh-CN
+incompressible Richtmyer Meshkov,不可压缩RM 不稳定性,zh-CN
+incompressible Richtmyer Meshkov instability,不可压缩RM 不稳定性,zh-CN
+incompressible flow,不可压缩流动,zh-CN
+incompressible fluid,不可压缩流体,zh-CN
+increased density,密度增加,zh-CN
+increased diffusivity,增大的扩散率,zh-CN
+increased mixing,混合增强,zh-CN
+index notation,指标记法,zh-CN
+indirect drive,间接驱动,zh-CN
+individual bubble,单个气泡,zh-CN
+individual modes,单个模态,zh-CN
+induced areal-density-perturbation growth,诱导面密度扰动增长,zh-CN
+induced flow,诱导流动,zh-CN
+induced mixing,诱导混合,zh-CN
+induced mixing layers,诱导混合层,zh-CN
+induced transparency,诱导透明性,zh-CN
+induced turbulence,诱导湍流,zh-CN
+induced turbulent mixing,诱导湍流混合,zh-CN
+induced velocity,诱导速度,zh-CN
+inertial,惯性,zh-CN
+inertial confinement fusion,惯性约束聚变,zh-CN
+inertial confinement fusion ICF,惯性约束聚变,zh-CN
+inertial confinement fusion capsule,惯性约束聚变靶丸,zh-CN
+inertial sublayer,惯性底层,zh-CN
+inertial subrange,惯性子区,zh-CN
+infinite,无限,zh-CN
+infinite-reynolds-number,无限雷诺数,zh-CN
+inhomogeneous flow,非均匀流,zh-CN
+inhomogeneous turbulence,非均匀湍流,zh-CN
+initial amplitude,初始振幅,zh-CN
+initial bubble,初始气泡,zh-CN
+initial condition for reshock,反射激波初始条件,zh-CN
+initial conditions,初始条件,zh-CN
+initial density,初始密度,zh-CN
+initial density ratio,初始密度比,zh-CN
+initial growth,初始增长,zh-CN
+initial growth rate,初始增长率,zh-CN
+initial interface,初始界面,zh-CN
+initial layer width,初始层宽度,zh-CN
+initial linear growth,初始线性增长,zh-CN
+initial linear growth rate,初始线性增长率,zh-CN
+initial modes,初始模态,zh-CN
+initial perturbation,初始扰动,zh-CN
+initial perturbation amplitude,初始扰动振幅,zh-CN
+initial perturbation growth,初始扰动增长,zh-CN
+initial perturbation phase,初始扰动阶段,zh-CN
+initial perturbation power,初始扰动功率,zh-CN
+initial perturbation power spectra,初始扰动功率谱,zh-CN
+initial perturbation spectra,初始扰动谱,zh-CN
+initial perturbation spectrum,初始扰动谱,zh-CN
+initial perturbation wavelength,初始扰动波长,zh-CN
+initial pressure,初始压力,zh-CN
+initial scaled amplitude,初始标度振幅,zh-CN
+initial shock,初始激波,zh-CN
+initial shock wave,初始激波,zh-CN
+initial single-mode perturbation,初始单模扰动,zh-CN
+initial sinusoidal perturbation,初始正弦扰动,zh-CN
+initial spectrum,初始谱,zh-CN
+initial surface,初始表面,zh-CN
+initial temperature,初始温度,zh-CN
+initial velocity,初始速度,zh-CN
+initial vorticity,初始涡量,zh-CN
+initial wavelength,初始波长,zh-CN
+inner layer,内层,zh-CN
+inner mixing,内混合,zh-CN
+inner mixing zone,内混合区,zh-CN
+inner perturbation,内界面扰动,zh-CN
+inner region,内区,zh-CN
+inner surface,内表面,zh-CN
+inside surface,内表面,zh-CN
+inside the bubble,气泡内部,zh-CN
+inside the hohlraum,黑腔内,zh-CN
+instabilities,不稳定性,zh-CN
+instabilities growth,不稳定性增长,zh-CN
+instabilities with all density,任意密度比不稳定性,zh-CN
+instability,不稳定性,zh-CN
+instability amplitude,不稳定性振幅,zh-CN
+instability development,不稳定性发展,zh-CN
+instability effects,不稳定性效应,zh-CN
+instability evolution,不稳定性演化,zh-CN
+instability experiments,不稳定性实验,zh-CN
+instability growth,不稳定性增长,zh-CN
+instability growth after reshock,反射激波后不稳定性增长,zh-CN
+instability growth rate,不稳定性增长率,zh-CN
+instability induced,不稳定性诱导,zh-CN
+instability induced flow,不稳定性诱导流动,zh-CN
+instability late-time scaling,晚期标度律,zh-CN
+instability mechanisms,不稳定性机理,zh-CN
+instability mode,不稳定模态,zh-CN
+instability of liquid,液体表面不稳定性,zh-CN
+instability of liquid surfaces,液体表面不稳定性,zh-CN
+instability structure,不稳定性结构,zh-CN
+instability turbulent mixing,不稳定性湍流混合,zh-CN
+instability upon reshock,反射激波作用下的不稳定性,zh-CN
+instability with reshock,反射激波不稳定性,zh-CN
+instantaneous density,瞬时密度,zh-CN
+instantaneous growth,瞬时增长,zh-CN
+instantaneous growth rate,瞬时增长率,zh-CN
+instantaneous streamwise velocity,瞬时流向速度,zh-CN
+instantaneous velocity,瞬时速度,zh-CN
+integral,积分,zh-CN
+integral length scale,积分长度尺度,zh-CN
+integral mixing,积分混合,zh-CN
+integral mixing width,积分混合宽度,zh-CN
+integral scale,积分的长度尺度,zh-CN
+integrated kinetic energy spectrum,积分动能谱,zh-CN
+intense laser,强激光,zh-CN
+intense mixing,强混合,zh-CN
+intense turbulence,强湍流,zh-CN
+intense vorticity,强涡量,zh-CN
+interaction of planar shock,平面激波相互作用,zh-CN
+interaction region,相互作用区,zh-CN
+interaction with reshock,与反射激波的相互作用,zh-CN
+interaction with the shock,与激波的相互作用,zh-CN
+interactions between modes,模态间相互作用,zh-CN
+interacts with the mixing,与混合层相互作用,zh-CN
+interface,界面,zh-CN
+interface between two fluids,界面,zh-CN
+interface between two gases,两种气体间界面,zh-CN
+interface evolution,界面演化,zh-CN
+interface of two gases,两种气体界面,zh-CN
+interface perturbation,界面扰动,zh-CN
+interface velocity,界面速度,zh-CN
+interfacial amplitude,界面振幅,zh-CN
+interfacial fluid mixing,界面流体混合,zh-CN
+interfacial growth,界面增长,zh-CN
+interfacial growth rate,界面增长率,zh-CN
+interfacial hydrodynamic instability,界面流体力学不稳定性,zh-CN
+interfacial instability,界面不稳定性,zh-CN
+interfacial mixing,界面混合,zh-CN
+interfacial surface,界面,zh-CN
+interfacial tension,界面张力,zh-CN
+interfacial velocity,界面速度,zh-CN
+intermediate layer,中间层,zh-CN
+intermediate shock,中间激波,zh-CN
+intermittency,间歇性,zh-CN
+internal flow,内部流动,zh-CN
+internal waves,内波,zh-CN
+interscale energy transfer,尺度间能量传递,zh-CN
+intersection of surfaces,面的相交,zh-CN
+invariant mixing,尺度不变混合,zh-CN
+invariant mixing rates,尺度不变混合率,zh-CN
+invariants,不变量,zh-CN
+inverse bremsstrahlung,碰撞吸收,zh-CN
+inverse fourier transform,逆傅里叶变换,zh-CN
+inviscid,无黏,zh-CN
+inviscid flow,无粘流动,zh-CN
+inward-moving transmitted shock,向内运动的透射激波,zh-CN
+ion sphere model,离子球模型,zh-CN
+ion temperature,离子温度,zh-CN
+ionization balance,电离平衡,zh-CN
+ionization front,电离阵面,zh-CN
+ionizing plasmas,电离等离子体,zh-CN
+irrotational,无旋的,zh-CN
+irrotational strained turbulence,无旋应变湍流,zh-CN
+isolated rippled shock,孤立波纹激波,zh-CN
+isolated rippled shock fronts,孤立波纹激波阵面,zh-CN
+isotropic turbulence,各向同性湍流,zh-CN
+isotropic turbulence limit,各向同性湍流极限,zh-CN
+isotropic turbulent flow,各向同性湍流,zh-CN
+jet,射流,zh-CN
+jet velocity,射流速度,zh-CN
+joint probability density,联合概率密度,zh-CN
+jump conditions,跳跃条件,zh-CN
+jump velocity,跳跃速度,zh-CN
+just after the shock,激波通过后瞬间,zh-CN
+just before reshock,反射激波前,zh-CN
+kernel,滤波核,zh-CN
+kinematic viscosity,运动黏度,zh-CN
+kinetic energy density,动能密度,zh-CN
+kinetic energy spectra,动能谱,zh-CN
+kinetic energy spectrum,动能谱,zh-CN
+kinetic theory of gases,气体分子动力学,zh-CN
+kolmogorov length scale,Kolmogorov 尺度,zh-CN
+kolmogorov scales,Kolmogorov 尺度,zh-CN
+kolmogorov-based,基于柯尔莫哥洛夫的,zh-CN
+lagrangian,拉格朗日,zh-CN
+laminar,层流,zh-CN
+laminar boundary layers,层流边界层,zh-CN
+laminar flow,层流,zh-CN
+laminar shear layer,层流剪切层,zh-CN
+large-eddy,大涡,zh-CN
+large-eddy simulation,大涡数值模拟,zh-CN
+large-scale modes,大尺度模态,zh-CN
+large-scale structure,大尺度结构,zh-CN
+large-scale turbulence,大尺度湍流,zh-CN
+larger amplitude,较大振幅,zh-CN
+larger density,较大密度,zh-CN
+larger initial amplitude,较大的初始振幅,zh-CN
+larger perturbation,较大扰动,zh-CN
+laser,激光,zh-CN
+laser ablation,激光烧蚀,zh-CN
+laser energy,激光能量,zh-CN
+laser light,激光,zh-CN
+laser plasma,激光等离子体,zh-CN
+laser power,激光功率,zh-CN
+laser pulse,激光脉冲,zh-CN
+laser scattering,激光散射,zh-CN
+laser sheet,激光片光,zh-CN
+laser sheet thickness,激光片光厚度,zh-CN
+laser sheet with thickness,激光片光,zh-CN
+laser spot,激光光斑,zh-CN
+laser wavelength,激光波长,zh-CN
+laser-driven shock,激光驱动激波,zh-CN
+late shock,后到激波,zh-CN
+late times after reshock,反射激波后晚期,zh-CN
+late-time amplitude,后期振幅,zh-CN
+late-time bubble,后期气泡,zh-CN
+late-time bubble velocity,后期气泡速度,zh-CN
+late-time growth,后期增长,zh-CN
+late-time mixing,后期混合,zh-CN
+late-time turbulent mixing,晚期湍流混合,zh-CN
+lateral velocity,横向速度,zh-CN
+latest time before reshock,反射激波前最晚时刻,zh-CN
+law growth,幂律增长,zh-CN
+law of the wall,壁面律,zh-CN
+layer after reshock,反射激波后混合层,zh-CN
+layer development,层发展,zh-CN
+layer evolution,层演化,zh-CN
+layer growth,混合层增长,zh-CN
+layer growth rate,层增长率,zh-CN
+layer regions,层区域,zh-CN
+layer thickness,层厚度,zh-CN
+layer transition,层转捩,zh-CN
+layer width,层宽,zh-CN
+layered capsule,分层靶丸,zh-CN
+length scale,长度尺度,zh-CN
+light gas layer,轻气体层,zh-CN
+limiting behavior,极限行为,zh-CN
+linear,线性,zh-CN
+linear Richtmyer–Meshkov instability,线性RM 不稳定性,zh-CN
+linear amplitude,线性振幅,zh-CN
+linear amplitude growth,线性振幅增长,zh-CN
+linear amplitude growth rate,线性振幅增长率,zh-CN
+linear behavior,线性行为,zh-CN
+linear density,线性密度,zh-CN
+linear density profile,线性密度剖面,zh-CN
+linear evolution,线性演化,zh-CN
+linear growth,线性增长,zh-CN
+linear growth phase,线性增长阶段,zh-CN
+linear growth rate,线性增长率,zh-CN
+linear growth regime,线性增长阶段,zh-CN
+linear growth with time,随时间线性增长,zh-CN
+linear instability,线性不稳定性,zh-CN
+linear perturbation,线性扰动,zh-CN
+linear phase,线性阶段,zh-CN
+linear profiles,线性剖面,zh-CN
+linear regime,线性阶段,zh-CN
+linear scheme,线性格式,zh-CN
+linear stability,线性稳定性,zh-CN
+linear stability analysis,线性稳定性分析,zh-CN
+linear superposition,线性叠加,zh-CN
+linear theory,线性理论,zh-CN
+linear velocity,线性速度,zh-CN
+linear waves,线性波,zh-CN
+linearized perturbation,线性化扰动,zh-CN
+liquid density,液体密度,zh-CN
+liquid layer,液层,zh-CN
+local defect growth,局部缺陷增长,zh-CN
+local density,局部密度,zh-CN
+local density gradient,局部密度梯度,zh-CN
+local flow,局部流动,zh-CN
+local isotropy,局部各向同性,zh-CN
+local length scale,局部长度尺度,zh-CN
+local pressure,局部压强,zh-CN
+local shock,局部激波,zh-CN
+local temperature,局部温度,zh-CN
+local velocity,局部速度,zh-CN
+local velocity gradient,局部速度梯度,zh-CN
+local vorticity,局部涡量,zh-CN
+localized vorticity,局部涡量,zh-CN
+log law,对数律,zh-CN
+log layer,对数层,zh-CN
+long wavelength,长波长,zh-CN
+long wavelength perturbations,长波扰动,zh-CN
+long-wavelength modes,长波模态,zh-CN
+longer wavelength,更长波长,zh-CN
+longitudinal,纵向,zh-CN
+longitudinal velocity,纵向速度,zh-CN
+low-speed flow,低速流动,zh-CN
+lower density,低密度,zh-CN
+lower growth,较低增长,zh-CN
+lower growth rate,较低增长率,zh-CN
+lower mode,低阶模态,zh-CN
+lower pressure,较低压力,zh-CN
+lower temperature,较低温度,zh-CN
+lower velocity,较低速度,zh-CN
+mach number,马赫数,zh-CN
+mach reflection,马赫反射,zh-CN
+magnetic Rayleigh Taylor instability,磁RT 不稳定性,zh-CN
+magnetic drive,磁驱动,zh-CN
+magnetic field,磁场,zh-CN
+magnetic pressure,磁压,zh-CN
+magnetohydrodynamic implosion structure,磁流体力学内爆结构,zh-CN
+magnetohydrodynamic shock,磁流体激波,zh-CN
+magnetohydrodynamics,磁流体力学,zh-CN
+marshak waves,马夏克波,zh-CN
+mass ablation,质量烧蚀,zh-CN
+mass density,质量密度,zh-CN
+mass diffusivity,质量扩散系数,zh-CN
+mass transfer,质量传递,zh-CN
+mass velocity,质量速度,zh-CN
+material density,材料密度,zh-CN
+material interface,材料界面,zh-CN
+material layer,材料层,zh-CN
+material mixing,材料混合,zh-CN
+maximum amplitude,最大振幅,zh-CN
+maximum density,最大密度,zh-CN
+maximum jet velocity,最大射流速度,zh-CN
+maximum pressure,最大压力,zh-CN
+maximum velocity,最大速度,zh-CN
+maximum vorticity,最大涡量,zh-CN
+maxwell equations,麦克斯韦方程组,zh-CN
+mean drag,平均阻力,zh-CN
+mean field,平均场,zh-CN
+mean flow,平均流,zh-CN
+mean gradient,平均梯度,zh-CN
+mean heat transfer,平均传热,zh-CN
+mean kinetic energy,平均动能,zh-CN
+mean pressure,平均压力,zh-CN
+mean scalar gradient,平均标量梯度,zh-CN
+mean streamwise velocity,平均流向速度,zh-CN
+mean temperature,平均温度,zh-CN
+mean temperature gradient,平均温度梯度,zh-CN
+mean velocity,平均速度,zh-CN
+mean vorticity,平均涡量,zh-CN
+measure,测量,zh-CN
+measure hydrodynamic instability,测量流体动力学不稳定性,zh-CN
+measure the growth,测量增长,zh-CN
+measure the velocity,测量速度,zh-CN
+measured amplitude,实测振幅,zh-CN
+measured growth,实测增长,zh-CN
+measured growth rate,实测增长率,zh-CN
+measured initial growth rate,实测初始增长率,zh-CN
+measured mixing,实测混合,zh-CN
+measured pressure,测量压力,zh-CN
+measured shock,实测激波,zh-CN
+measured spectrum,测量谱,zh-CN
+measured velocity,测量速度,zh-CN
+measurement,测量,zh-CN
+measuring the velocity,测量速度,zh-CN
+mechanism driving the instability,驱动不稳定性的机制,zh-CN
+membrane effect,膜效应,zh-CN
+membraneless experiment,无膜实验,zh-CN
+merged shock,合并激波,zh-CN
+method for compressible flows,可压缩流方法,zh-CN
+mhd equations,磁流体力学方程组,zh-CN
+microscale,微尺度,zh-CN
+middle layer,中间层,zh-CN
+miscible Rayleigh-Taylor instability,混溶RT 不稳定性,zh-CN
+miscible plasma,可混溶等离子体,zh-CN
+mitigate hydrodynamic instabilities growth,抑制流体力学不稳定性增长,zh-CN
+mix layer,混合层,zh-CN
+mixed layer,混合层,zh-CN
+mixed region,混合区,zh-CN
+mixing,混合,zh-CN
+mixing after reshock,反射激波后混合,zh-CN
+mixing between the capsule,靶丸与燃料间的混合,zh-CN
+mixing development,混合发展,zh-CN
+mixing effects,混合效应,zh-CN
+mixing enhancement,混合增强,zh-CN
+mixing evolution,混合演化,zh-CN
+mixing flow,混合流,zh-CN
+mixing fronts,混合前沿,zh-CN
+mixing growth,混合增长,zh-CN
+mixing induced,诱导混合,zh-CN
+mixing layer,混合层,zh-CN
+mixing layer growth,混合层增长,zh-CN
+mixing layer growth rate,混合层增长率,zh-CN
+mixing layer thickness,混合层厚度,zh-CN
+mixing layer width,混合层宽度,zh-CN
+mixing length,混合长度,zh-CN
+mixing length model,混合长度模型,zh-CN
+mixing measurements,混合测量,zh-CN
+mixing mechanisms,混合机制,zh-CN
+mixing rates,混合率,zh-CN
+mixing region,混合区,zh-CN
+mixing thickness,混合厚度,zh-CN
+mixing time,混合时间,zh-CN
+mixing transition,混合转捩,zh-CN
+mixing transition criteria,混合转捩判据,zh-CN
+mixing transition in turbulent,混合转捩,zh-CN
+mixing under reshock,反射激波下的混合,zh-CN
+mixing width,混合宽度,zh-CN
+mixing width amplitude,混合宽度幅值,zh-CN
+mixing width growth,混合宽度增长,zh-CN
+mixing width growth rate,混合宽度增长率,zh-CN
+mixing zone,混合区,zh-CN
+mixing zone evolution,混合区演化,zh-CN
+mixing zone width,混合区宽度,zh-CN
+mixture density,混合密度,zh-CN
+modal amplitude,模态振幅,zh-CN
+mode,模态,zh-CN
+mode amplitude,模态振幅,zh-CN
+mode coupling,模态耦合,zh-CN
+mode growth,模态增长,zh-CN
+mode sinusoidal perturbation,单模正弦扰动,zh-CN
+model,模型,zh-CN
+model constant,模型常数,zh-CN
+model for Richtmyer-Meshkov instability,RM 不稳定性模型,zh-CN
+model for large-scale turbulence,大尺度湍流模型,zh-CN
+model for the growth,增长模型,zh-CN
+model for the perturbation,扰动模型,zh-CN
+model for turbulence,湍流模型,zh-CN
+model for turbulent mixing,湍流混合模型,zh-CN
+model spectrum,模型谱,zh-CN
+modeling,建模,zh-CN
+modeling the instability,不稳定性建模,zh-CN
+models,模型,zh-CN
+modulated laser,调制激光,zh-CN
+modulated laser prepulse,调制激光预脉冲,zh-CN
+modulation amplitude,调制幅度,zh-CN
+molecular,分子,zh-CN
+molecular diffusion,分子扩散,zh-CN
+molecular diffusivity,分子扩散系数,zh-CN
+molecular mixing,分子混合,zh-CN
+molecular mixing rates,分子混合速率,zh-CN
+molecular motion,分子运动,zh-CN
+molecular transport,分子输运,zh-CN
+molecular viscosity,分子黏度,zh-CN
+momentum,动量,zh-CN
+momentum conservation,动量守恒,zh-CN
+momentum defect,动量亏损,zh-CN
+momentum deficit,动量亏损,zh-CN
+momentum diffusivity,动量扩散率,zh-CN
+momentum equation,动量方程,zh-CN
+momentum flux,动量通量,zh-CN
+momentum thickness,动量厚度,zh-CN
+momentum transfer,动量传递,zh-CN
+motion of a body,物体运动,zh-CN
+motion of a fluid,流体的运动,zh-CN
+motion velocity,运动速度,zh-CN
+moving fluid,运动流体,zh-CN
+moving medium,运动介质,zh-CN
+moving point,运动质点,zh-CN
+moving shock,运动激波,zh-CN
+moving shock wave,运动激波,zh-CN
+multi-fluid mixing,多流体混合,zh-CN
+multi-mode Richtmyer Meshkov instability,多模RM 不稳定性,zh-CN
+multi-mode cases after reshock,反射激波后多模工况,zh-CN
+multi-mode initial perturbation,多模初始扰动,zh-CN
+multi-mode perturbation,多模扰动,zh-CN
+multicomponent flow,多组分流动,zh-CN
+multilayer fluids with surface,带表面张力的多层流体,zh-CN
+multimode Rayleigh-Taylor instability,多模RT 不稳定性,zh-CN
+multimode Richtmyer-Meshkov instability,多模RM 不稳定性,zh-CN
+multimode initial perturbation,多模初始扰动,zh-CN
+multimode perturbation,多模扰动,zh-CN
+multiphase flow,多相流,zh-CN
+multiphysics,多物理现象,zh-CN
+multiple scales,多尺度,zh-CN
+multiple shock,多次激波,zh-CN
+multiple shock waves,多次激波,zh-CN
+multiscale,多尺度,zh-CN
+nal velocity,最终速度,zh-CN
+narrowband Richtmyer Meshkov instability,窄带RM 不稳定性,zh-CN
+near the bubble,气泡附近,zh-CN
+near-wall region,近壁区,zh-CN
+negative amplitude,负振幅,zh-CN
+negative density,负密度,zh-CN
+negative growth,负增长,zh-CN
+negative growth rate,负增长率,zh-CN
+negative pressure,负压,zh-CN
+negative vorticity,负涡量,zh-CN
+negligible,可忽略的,zh-CN
+nement fusion ICF,惯性约束聚变,zh-CN
+nement ratio,细化比,zh-CN
+neutron spectrum,中子能谱,zh-CN
+noise ratio,噪声比,zh-CN
+non-dimensional amplitude,无量纲振幅,zh-CN
+non-linear growth,非线性增长,zh-CN
+non-planar shock,非平面激波,zh-CN
+non-reflecting boundary condition,无反射边界条件,zh-CN
+non-uniform laser,非均匀激光,zh-CN
+nonlinear,非线性,zh-CN
+nonlinear Bell-Plesset effects,非线性Bell-Plesset效应,zh-CN
+nonlinear Richtmyer Meshkov instability,非线性RM 不稳定性,zh-CN
+nonlinear amplitudes,非线性振幅,zh-CN
+nonlinear behavior,非线性行为,zh-CN
+nonlinear bubble,非线性气泡,zh-CN
+nonlinear bubble evolution,非线性气泡演化,zh-CN
+nonlinear development,非线性发展,zh-CN
+nonlinear effects,非线性效应,zh-CN
+nonlinear evolution,非线性演化,zh-CN
+nonlinear growth,非线性增长,zh-CN
+nonlinear growth rate,非线性增长率,zh-CN
+nonlinear incompressible Rayleigh-Taylor instability,非线性不可压缩RT 不稳定性,zh-CN
+nonlinear initial perturbation,非线性初始扰动,zh-CN
+nonlinear instability,非线性不稳定性,zh-CN
+nonlinear mixing,非线性混合,zh-CN
+nonlinear mode,非线性模态,zh-CN
+nonlinear model,非线性模型,zh-CN
+nonlinear perturbation,非线性扰动,zh-CN
+nonlinear phase,非线性阶段,zh-CN
+nonlinear regime,非线性阶段,zh-CN
+nonlinear scheme,非线性格式,zh-CN
+nonlinear structure,非线性结构,zh-CN
+nonlinear term,非线性项,zh-CN
+nonlinear theory,非线性理论,zh-CN
+nonlinear wave,非线性波,zh-CN
+nonlinearity,非线性,zh-CN
+nonuniform ablation,非均匀烧蚀,zh-CN
+nonuniform laser,非均匀激光,zh-CN
+nonuniform laser ablation,非均匀激光烧蚀,zh-CN
+nonuniform shock,非均匀激波,zh-CN
+nonuniform shock wave,非均匀激波,zh-CN
+nonuniform velocity,非均匀速度,zh-CN
+normal gradient,法向梯度,zh-CN
+normal mode,简正模态,zh-CN
+normal shock,正激波,zh-CN
+normal shock wave,正激波,zh-CN
+normal stress,法向应力,zh-CN
+normal velocity,法向速度,zh-CN
+normalized amplitude,归一化振幅,zh-CN
+normalized density,归一化密度,zh-CN
+normalized growth,归一化增长,zh-CN
+normalized growth rate,归一化增长率,zh-CN
+normalized mixed mass,归一化混合质量,zh-CN
+normalized pressure,归一化压力,zh-CN
+normalized velocity,归一化速度,zh-CN
+numerical,数值,zh-CN
+numerical considerations,数值考量,zh-CN
+numerical dissipation,数值耗散,zh-CN
+numerical investigation,数值研究,zh-CN
+numerical methods,数值方法,zh-CN
+numerical simulations,数值模拟,zh-CN
+nusselt number,努塞尔数,zh-CN
+oblique,斜着,zh-CN
+oblique shock,斜激波,zh-CN
+oblique shock wave,斜激波,zh-CN
+oblique shocks,斜激波,zh-CN
+obtained,得到,zh-CN
+ocean waves,海浪,zh-CN
+one-dimensional,一维,zh-CN
+one-dimensional gas dynamics,一维气体动力学,zh-CN
+one-dimensional gas dynamics theory,一维气体动力学理论,zh-CN
+one-dimensional shock,一维激波,zh-CN
+one-dimensional spectra,一维谱,zh-CN
+one-dimensional velocity,一维速度,zh-CN
+one-equation models,单方程模型,zh-CN
+one-equation turbulence,一方程湍流模型,zh-CN
+opacities,不透明度,zh-CN
+opacity,不透明度,zh-CN
+optical depth,光学深度,zh-CN
+optically thick,光学厚,zh-CN
+optically thin,光学薄,zh-CN
+order of magnitude,数量级,zh-CN
+ordered vorticity,有序涡量,zh-CN
+ordinary shock,普通激波,zh-CN
+original shock,初始激波,zh-CN
+original vorticity,原始涡量,zh-CN
+oscillating amplitude,振荡振幅,zh-CN
+oscillating pressure,振荡压力,zh-CN
+oscillating shock,振荡激波,zh-CN
+oscillating the shock,激波振荡,zh-CN
+oscillation amplitude,振荡幅度,zh-CN
+oscillator laser,激光振荡器,zh-CN
+osculating parabola,密切抛物线,zh-CN
+out-of-plane velocity,离面速度,zh-CN
+out-of-plane vorticity,面外涡量,zh-CN
+outer layer,外层,zh-CN
+outer layers,外层,zh-CN
+outer perturbation,外部扰动,zh-CN
+outer region,外部区域,zh-CN
+outer scale reynolds number,外尺度雷诺数,zh-CN
+outer surface,外表面,zh-CN
+outer-scale viscous shear layer,外尺度黏性剪切层,zh-CN
+outflow,出流,zh-CN
+outside the layer,层外,zh-CN
+outside the mixing layer,混合层外,zh-CN
+overlap region,重叠区域,zh-CN
+oxidizer mixing,氧化剂混合,zh-CN
+parallel shear flow,平行剪切流,zh-CN
+parallel shock,平行激波,zh-CN
+particle density,粒子密度,zh-CN
+particle image velocimetry,粒子图像测速,zh-CN
+particle image velocimetry PIV,粒子图像测速,zh-CN
+particle velocity,质点速度,zh-CN
+passage of the shock,激波通过,zh-CN
+passing shock wave,通过激波,zh-CN
+passive-scalar mixing,被动标量混合,zh-CN
+peak amplitude,峰值振幅,zh-CN
+peak implosion velocity,峰值内爆速度,zh-CN
+peak pressure,峰值压力,zh-CN
+peak ratio,峰值比,zh-CN
+peak turbulent kinetic energy,峰值湍动能,zh-CN
+peak velocity,峰值速度,zh-CN
+peak-to-valley amplitude,峰谷幅值,zh-CN
+peclet number,佩克莱数,zh-CN
+periodic flow,周期流动,zh-CN
+perturbation,扰动,zh-CN
+perturbation amplitude,扰动振幅,zh-CN
+perturbation amplitude growth,扰动振幅增长,zh-CN
+perturbation amplitude growth rate,扰动振幅增长率,zh-CN
+perturbation amplitude versus time,扰动振幅随时间变化,zh-CN
+perturbation development,扰动发展,zh-CN
+perturbation effects,扰动效应,zh-CN
+perturbation evolution,扰动演化,zh-CN
+perturbation expansion,微扰展开,zh-CN
+perturbation growth,扰动增长,zh-CN
+perturbation growth rate,扰动增长率,zh-CN
+perturbation mode,扰动模态,zh-CN
+perturbation phase,扰动相位,zh-CN
+perturbation power,扰动功率,zh-CN
+perturbation power spectra,扰动功率谱,zh-CN
+perturbation spectra,扰动谱,zh-CN
+perturbation spectrum,扰动谱,zh-CN
+perturbation velocity,扰动速度,zh-CN
+perturbation wave,扰动波,zh-CN
+perturbation wavelength,扰动波长,zh-CN
+perturbations on continuous interface,连续界面上的扰动,zh-CN
+perturbations on the interface,界面扰动,zh-CN
+perturbations with amplitude,具有振幅的扰动,zh-CN
+perturbed density,扰动密度,zh-CN
+perturbed inner surface,扰动内界面,zh-CN
+perturbed interface,扰动界面,zh-CN
+perturbed layer,扰动层,zh-CN
+perturbed outer surface,扰动外表面,zh-CN
+perturbed shock,扰动激波,zh-CN
+perturbed shock front,扰动激波阵面,zh-CN
+perturbed shock wave,扰动激波,zh-CN
+perturbed surface,扰动界面,zh-CN
+perturbed velocity,扰动速度,zh-CN
+petawatt laser,拍瓦激光,zh-CN
+phase,相位,zh-CN
+phase inversion,相位反转,zh-CN
+phase transition,相变,zh-CN
+physical space,物理空间,zh-CN
+physical viscosity,物理黏性,zh-CN
+piezoelectric pressure,压电压力,zh-CN
+pipe,管流,zh-CN
+pipe cross-section,管道横截面,zh-CN
+pipe flow,管流,zh-CN
+planar density,平面密度,zh-CN
+planar incident shock,平面入射激波,zh-CN
+planar interface,平面界面,zh-CN
+planar laser,平面激光,zh-CN
+planar shock,平面激波,zh-CN
+planar shock front,平面激波阵面,zh-CN
+planar shock wave,平面激波,zh-CN
+planck mean opacity,普朗克平均比不透明度,zh-CN
+plane,飞机,zh-CN
+plane mixing,平面混合,zh-CN
+plane mixing layer,平面混合层,zh-CN
+plane shock,平面激波,zh-CN
+plane shock wave,平面激波,zh-CN
+plane surface,平面,zh-CN
+planetary boundary layers,行星边界层,zh-CN
+plasma,等离子体,zh-CN
+plasma flows,等离子体流,zh-CN
+plasma potential,等离子体势能,zh-CN
+plasma regime,等离子体区,zh-CN
+plasma turbulence,等离子体湍流,zh-CN
+plumes,羽流,zh-CN
+poisson adiabatic,泊松绝热,zh-CN
+polygonal shock,多边形激波,zh-CN
+polytropic gas,多方气体,zh-CN
+polytropic index,多方指数,zh-CN
+positive streamwise velocity,正的流向速度,zh-CN
+positive velocity,正速度,zh-CN
+positive vorticity,正涡量,zh-CN
+post reshock,反射激波后,zh-CN
+post shock,激波后,zh-CN
+post-reshock growth,反射激波后增长,zh-CN
+post-reshock growth rate,反射激波后增长率,zh-CN
+post-reshock mixing,反射激波后混合,zh-CN
+post-reshock mixing layer,反射激波后混合层,zh-CN
+post-shock amplitude,波后振幅,zh-CN
+post-shock flow,激波后流动,zh-CN
+post-shock growth,波后增长,zh-CN
+post-shock perturbation,波后扰动,zh-CN
+post-shock pressure,激波后压力,zh-CN
+postshock amplitude,波后振幅,zh-CN
+potential flow,势流,zh-CN
+potential flow past a body,有势绕流,zh-CN
+power spectra,功率谱,zh-CN
+power spectral density,功率谱密度,zh-CN
+power spectrum,功率谱,zh-CN
+power-law growth,幂律增长,zh-CN
+power-law growth rate,幂律增长率,zh-CN
+power-law spectra,幂律谱,zh-CN
+powerful laser,强激光,zh-CN
+prandtl number,普朗特数,zh-CN
+pre-reshock amplitude,反射激波前振幅,zh-CN
+pre-reshock growth,反射激波前增长,zh-CN
+pre-reshock growth rate,反射激波前增长率,zh-CN
+pre-shock amplitude,激波前振幅,zh-CN
+pre-shock perturbation,激波前扰动,zh-CN
+predict the amplitude growth,预测振幅增长,zh-CN
+predict the growth,预测增长率,zh-CN
+predict the linear growth,预测线性增长,zh-CN
+predict the nonlinear growth,预测非线性增长,zh-CN
+predicted growth,预测增长,zh-CN
+predicting the growth,预测增长,zh-CN
+preheating ablation effects,预热烧蚀效应,zh-CN
+premixed compressible flows,预混可压缩流动,zh-CN
+premultiplied,预乘（谱）,zh-CN
+pressure,压力,zh-CN
+pressure amplitudes,压力幅值,zh-CN
+pressure behind the shock,激波后压力,zh-CN
+pressure boundary,压力边界,zh-CN
+pressure distribution,压力分布,zh-CN
+pressure fields,压力场,zh-CN
+pressure gradient,压力梯度,zh-CN
+pressure ionization,压致电离,zh-CN
+pressure perturbation,压力扰动,zh-CN
+pressure ratio,压力比,zh-CN
+pressure spectrum,压力谱,zh-CN
+pressure temperature,压力温度,zh-CN
+pressure variation,压强变化,zh-CN
+pressure waves,压力波,zh-CN
+pressure zone,压力区,zh-CN
+primary mode,主模态,zh-CN
+primary shock,主激波,zh-CN
+principal axes,主轴,zh-CN
+probability density,概率密度,zh-CN
+problems with hohlraums,与黑腔有关的其他问题,zh-CN
+produce baroclinic vorticity,产生斜压涡量,zh-CN
+produces transmitted shock,产生透射激波,zh-CN
+promote the growth,促进增长,zh-CN
+promotes the instability,促进不稳定性,zh-CN
+promotes the instability growth,促进不稳定性增长,zh-CN
+propagating shock,传播激波,zh-CN
+propagation,传播,zh-CN
+propagation of waves,波的传播,zh-CN
+properties,性质,zh-CN
+pseudo-steady,准稳态,zh-CN
+pseudo-steady flows,准稳态流动,zh-CN
+pulse laser,脉冲激光,zh-CN
+pulse-burst laser,脉冲串激光,zh-CN
+pulsed laser,脉冲激光,zh-CN
+pulsed power,脉冲功率,zh-CN
+pure shear flow,单纯剪切流动,zh-CN
+q-criterion,Q准则,zh-CN
+quasi-cylindrical shock,准柱面激波,zh-CN
+quasi-linear growth,准线性增长,zh-CN
+quasi-single-mode perturbation,准单模扰动,zh-CN
+quasi-single-mode perturbation growth,准单模扰动增长,zh-CN
+quick growth,快速生长,zh-CN
+radial velocity,径向速度,zh-CN
+radiation energy density,辐射能量密度,zh-CN
+radiation intensity,辐射强度,zh-CN
+radiation temperature,辐射温度,zh-CN
+radiation-dominated,辐射主导,zh-CN
+radiative shock,辐射激波,zh-CN
+radiative shocks,辐射激波,zh-CN
+radiative thermal instability,辐射热不稳定性,zh-CN
+radiative transfer,辐射输运,zh-CN
+random initial perturbation,随机初始扰动,zh-CN
+range,范围,zh-CN
+rapid growth,快速增长,zh-CN
+rapid instability,快速失稳,zh-CN
+rapid instability growth,不稳定性快速增长,zh-CN
+rapid mixing,快速混合,zh-CN
+rapid transition,快速转捩,zh-CN
+rarefaction,稀疏波,zh-CN
+rarefaction wave,稀疏波,zh-CN
+rarefaction waves,稀疏波,zh-CN
+rarefactions,稀疏过程,zh-CN
+rate after reshock,反射激波后增长率,zh-CN
+rate of the mixing,混合速率,zh-CN
+rate-of-strain tensor,应变率张量,zh-CN
+ratio,比值,zh-CN
+reaching the burning plasma,达到燃烧等离子体,zh-CN
+reacting shock,反应激波,zh-CN
+reactive flow,反应流,zh-CN
+real shock,真实激波,zh-CN
+realistic surface,真实表面,zh-CN
+realistic surface perturbations,真实表面扰动,zh-CN
+receptivity mechanisms,感受性机制,zh-CN
+reduce the growth,降低增长,zh-CN
+reduce the growth rate,降低增长率,zh-CN
+reduce the instability,降低不稳定性,zh-CN
+reduce the membrane effects,减弱膜效应,zh-CN
+reduced growth,增长减弱,zh-CN
+reduced growth rate,降低的增长率,zh-CN
+reduces the perturbation,减小扰动,zh-CN
+reducing the growth rate,降低增长率,zh-CN
+reference density,参考密度,zh-CN
+reflected,反射,zh-CN
+reflected compression waves,反射压缩波,zh-CN
+reflected rarefaction,反射稀疏波,zh-CN
+reflected rarefaction wave,反射稀疏波,zh-CN
+reflected rarefaction waves,反射稀疏波,zh-CN
+reflected shock,反射激波,zh-CN
+reflected shock wave,反射激波,zh-CN
+reflected waves,反射波,zh-CN
+reflecting,反射,zh-CN
+reflecting boundary condition,反射边界条件,zh-CN
+reflecting surface,反射面,zh-CN
+reflecting wedge,反射楔面,zh-CN
+reflection,反射,zh-CN
+reflection point,反射点,zh-CN
+reflections,反射,zh-CN
+refracted shock,折射激波,zh-CN
+refracted waves,折射波,zh-CN
+refraction,折射,zh-CN
+refractive index,折射率,zh-CN
+region,区域,zh-CN
+regular,规则,zh-CN
+relative density,相对密度,zh-CN
+relative velocity,相对速度,zh-CN
+relativistic fluid,相对论流体,zh-CN
+relativistic fluid dynamics,相对论流体动力学,zh-CN
+relativistic self-focusing,相对论自聚焦,zh-CN
+remain constant,保持不变,zh-CN
+renormalization group bubble,重整化群气泡,zh-CN
+represent the linear growth,表示线性增长,zh-CN
+reshock,反射激波,zh-CN
+reshock Shock,反射激波,zh-CN
+reshock conditions,反射激波条件,zh-CN
+reshock effect,反射激波效应,zh-CN
+reshock growth,反射激波增长,zh-CN
+reshock growth rate,反射激波增长率,zh-CN
+reshock mixing,反射激波混合,zh-CN
+reshock mixing layer,反射激波混合层,zh-CN
+reshock times,反射激波时刻,zh-CN
+reshock velocity,反射激波速度,zh-CN
+reshock wave,反射激波,zh-CN
+reshocked,反射激波,zh-CN
+reshocked Richtmyer–Meshkov instability,反射激波RM 不稳定性,zh-CN
+reshocked flow,反射激波后流动,zh-CN
+reshocked high-energy-density mixing,反射激波高能量密度混合,zh-CN
+reshocked high-energy-density mixing layer,反射激波高能量密度混合层,zh-CN
+reshocked mixing,反射激波混合,zh-CN
+reshocked mixing layer,反射激波混合层,zh-CN
+reshocked regime,反射激波工况,zh-CN
+reshocked single-mode Richtmyer-Meshkov instability,反射激波单模RM 不稳定性,zh-CN
+resolution,分辨率,zh-CN
+resolved scales,可解尺度,zh-CN
+resonance absorption,共振吸收,zh-CN
+resultant velocity,合速度,zh-CN
+return to isotropy,恢复各向同性,zh-CN
+reverberating waves,往复波,zh-CN
+reverse shock,返回激波,zh-CN
+reynolds analogy,雷诺类比,zh-CN
+reynolds decomposition,雷诺分解,zh-CN
+reynolds equations,雷诺方程,zh-CN
+reynolds number,雷诺数,zh-CN
+reynolds shear stress,雷诺切应力,zh-CN
+reynolds stress,雷诺应力,zh-CN
+reynolds stress equations,雷诺应力方程,zh-CN
+reynolds stress tensor,雷诺应力张量,zh-CN
+reynolds transport theorem,雷诺输运定理,zh-CN
+reynolds-averaged equations,雷诺平均方程,zh-CN
+reynolds-number similarity,雷诺数相似性,zh-CN
+riemann invariants,黎曼不变量,zh-CN
+rigid wall,刚性壁面,zh-CN
+ring shock,环形激波,zh-CN
+rippled incident shock,波纹入射激波,zh-CN
+rippled reshock,波纹反射激波,zh-CN
+rippled shock,波纹激波,zh-CN
+rippled shock amplitude,波纹激波振幅,zh-CN
+rippled shock fronts,波纹激波阵面,zh-CN
+rippled shock phase,波纹激波相位,zh-CN
+rippled shock wave,波纹激波,zh-CN
+rms amplitude,均方根振幅,zh-CN
+roll-up structures,卷起结构,zh-CN
+room temperature,室温,zh-CN
+rotation,旋转,zh-CN
+rotational form,旋转形式,zh-CN
+rotational velocity,旋转速度,zh-CN
+rough surface,粗糙表面,zh-CN
+roughness,粗糙度,zh-CN
+rst shock,第一道激波,zh-CN
+rst transmitted shock,第一道透射激波,zh-CN
+rupture pressure,破膜压力,zh-CN
+saturation amplitude,饱和振幅,zh-CN
+saturation mechanisms,饱和机制,zh-CN
+scalar,标量,zh-CN
+scalar energy spectra,标量能量谱,zh-CN
+scalar energy spectrum,标量能谱,zh-CN
+scalar field,标量场,zh-CN
+scalar fluctuations,标量脉动,zh-CN
+scalar gradient,标量梯度,zh-CN
+scalar mixing,标量混合,zh-CN
+scalar power spectra,标量功率谱,zh-CN
+scalar power spectrum,标量功率谱,zh-CN
+scalar spectrum,标量谱,zh-CN
+scalar turbulence,标量湍流,zh-CN
+scalar variance,标量方差,zh-CN
+scale decomposition,尺度分解,zh-CN
+scale for mixing,混合尺度,zh-CN
+scale ratio,尺度比,zh-CN
+scale reynolds number,尺度雷诺数,zh-CN
+scale separation,尺度分离,zh-CN
+scale space,尺度空间,zh-CN
+scaled amplitude,标度振幅,zh-CN
+scales,尺度,zh-CN
+scaling analysis,标度分析,zh-CN
+scaling exponent,标度指数,zh-CN
+schlieren,纹影,zh-CN
+schlieren images,纹影图像,zh-CN
+schmidt number,施密特数,zh-CN
+scramjet,超燃冲压发动机,zh-CN
+second shock wave,第二次激波,zh-CN
+second-order turbulence,二阶湍流,zh-CN
+secondary,二次,zh-CN
+secondary baroclinic vorticity,二次斜压涡量,zh-CN
+secondary compression effect,二次压缩效应,zh-CN
+secondary flow,二次流,zh-CN
+secondary instability,二次不稳定性,zh-CN
+secondary perturbations,二次扰动,zh-CN
+secondary shock,反射激波,zh-CN
+secondary structures,二次结构,zh-CN
+secondary transmitted shock,二次透射激波,zh-CN
+secondary vorticity,二次涡量,zh-CN
+secondary waves,二次波,zh-CN
+seed for instability,不稳定性种子,zh-CN
+seed magnetic fields,种子磁场,zh-CN
+seed the instability,激发不稳定性,zh-CN
+seeding density,示踪粒子密度,zh-CN
+self similarity,自相似性,zh-CN
+self-preservation,自我保存,zh-CN
+self-propelled body,自推进体,zh-CN
+self-propelled wake,自我推进尾迹,zh-CN
+self-similar Rayleigh Taylor mixing,自相似RT 混合,zh-CN
+self-similar Rayleigh Taylor turbulence,自相似RT 湍流,zh-CN
+self-similar growth,自相似增长,zh-CN
+self-similar growth rate,自相似增长率,zh-CN
+self-similar mixing,自相似混合,zh-CN
+self-similar solutions,自相似解,zh-CN
+self-similar turbulence,自相似湍流,zh-CN
+self-similar turbulent mixing,自相似湍流混合,zh-CN
+semi-annular convergent shock,半环形会聚激波,zh-CN
+semi-annular converging shock,半环形汇聚激波,zh-CN
+semi-annular shock,半环形激波,zh-CN
+semiannular shock,半环形激波,zh-CN
+sensitivity to initial conditions,对初始条件的敏感性,zh-CN
+separated flow,分离流,zh-CN
+separation,分离,zh-CN
+shaded region,阴影区域,zh-CN
+shear flow,剪切流,zh-CN
+shear instability,剪切不稳定性,zh-CN
+shear layer,剪切层,zh-CN
+shear layer mixing,剪切层混合,zh-CN
+shear stress spectrum,剪应力谱,zh-CN
+shear turbulence,剪切湍流,zh-CN
+shear velocity,剪切速度,zh-CN
+shear viscosity,剪切黏度,zh-CN
+shell capsule,壳层靶丸,zh-CN
+shell density,壳层密度,zh-CN
+shock,激波,zh-CN
+shock Mach,激波马赫数,zh-CN
+shock Mach number effects,激波马赫数效应,zh-CN
+shock accelerated heterogeneous bubbles,激波加速异质气泡,zh-CN
+shock acceleration,激波加速,zh-CN
+shock amplitude,激波振幅,zh-CN
+shock arrival time,激波到达时间,zh-CN
+shock behaviors,激波行为,zh-CN
+shock bubble,激波气泡,zh-CN
+shock compressed region,激波压缩区,zh-CN
+shock compression,激波压缩,zh-CN
+shock direction,激波方向,zh-CN
+shock dynamics,激波动力学,zh-CN
+shock frame,激波坐标系,zh-CN
+shock front,激波阵面,zh-CN
+shock impact,激波冲击,zh-CN
+shock impact the perturbation,激波冲击扰动,zh-CN
+shock instability,激波不稳定性,zh-CN
+shock interaction,激波相互作用,zh-CN
+shock interface,激波界面,zh-CN
+shock passage,激波通过,zh-CN
+shock perturbation,激波扰动,zh-CN
+shock phase,激波相位,zh-CN
+shock polar,激波极曲线,zh-CN
+shock pressure,激波压力,zh-CN
+shock propagation,激波传播,zh-CN
+shock propagation direction,激波传播方向,zh-CN
+shock rarefaction,激波-稀疏波,zh-CN
+shock strength,激波强度,zh-CN
+shock structure,激波结构,zh-CN
+shock surface,激波面,zh-CN
+shock transit time,激波渡越时间,zh-CN
+shock transmitted shock,透射激波,zh-CN
+shock tube,激波管,zh-CN
+shock tube experiments,激波管实验,zh-CN
+shock tube width,激波管宽度,zh-CN
+shock turbulence,激波-湍流,zh-CN
+shock velocity,激波速度,zh-CN
+shock vorticity,激波涡量,zh-CN
+shock wave,激波,zh-CN
+shock wave Shock,激波,zh-CN
+shock wave front,激波阵面,zh-CN
+shock wave reflection,激波反射,zh-CN
+shock wave reflections,激波反射,zh-CN
+shock wave velocity,激波速度,zh-CN
+shock waves,激波,zh-CN
+shock-accelerated heavy gas layer,激波加速重气体层,zh-CN
+shock-accelerated instability,激波加速不稳定性,zh-CN
+shock-accelerated layer,激波加速层,zh-CN
+shock-accelerated mixing,激波加速混合,zh-CN
+shock-accelerated mixing layer,激波加速混合层,zh-CN
+shock-accelerated thin fluid layer,激波加速薄流体层,zh-CN
+shock-driven,冲击驱动,zh-CN
+shock-driven instability,激波驱动不稳定性,zh-CN
+shock-driven mixing,激波驱动混合,zh-CN
+shock-driven turbulent mixing,激波驱动湍流混合,zh-CN
+shock-driven variable density,激波驱动变密度,zh-CN
+shock-driven variable-density flow,激波驱动变密度流动,zh-CN
+shock-induced compressible turbulent mixing,激波诱导可压缩湍流混合,zh-CN
+shock-induced instability,激波诱导不稳定性,zh-CN
+shock-induced interfacial instability,激波诱导界面不稳定性,zh-CN
+shock-induced mixing,激波诱导混合,zh-CN
+shock-induced single mode,激波诱导单模,zh-CN
+shock-induced transition,激波诱导转捩,zh-CN
+shock-induced turbulence,激波诱导湍流,zh-CN
+shocked fluid layer,受冲击流体层,zh-CN
+shocked gas bubble,激波作用气泡,zh-CN
+shocked gas layer,受激波作用的气体层,zh-CN
+shocked interface,激波作用界面,zh-CN
+shocked mixing,受激波混合,zh-CN
+shocked mixing layer,冲击混合层,zh-CN
+shocked variable-density flow,激波作用下的变密度流动,zh-CN
+shockwavereflectionphenomena,激波反射现象,zh-CN
+short wavelength,短波长,zh-CN
+short wavelength perturbations,短波长扰动,zh-CN
+short-wavelength mode,短波长模态,zh-CN
+shorter wavelength,短波长,zh-CN
+shorter wavelength perturbations,短波长扰动,zh-CN
+signal amplitude,信号幅值,zh-CN
+signal-to-noise ratio,信噪比,zh-CN
+similarity analysis,相似性分析,zh-CN
+similarity variable,相似变量,zh-CN
+simple wave,简单波,zh-CN
+simplified perturbation,简化扰动,zh-CN
+simulated density,模拟密度,zh-CN
+simulated flow,模拟流动,zh-CN
+simulation,模拟,zh-CN
+simulation of turbulent mixing,湍流混合模拟,zh-CN
+simulation time,模拟时间,zh-CN
+single bubble,单气泡,zh-CN
+single mode,单模,zh-CN
+single shock,单次激波,zh-CN
+single velocity,单一速度,zh-CN
+single wavelength,单波长,zh-CN
+single-mode Rayleigh Taylor instability,单模RT 不稳定性,zh-CN
+single-mode Richtmyer Meshkov,单模RM,zh-CN
+single-mode Richtmyer Meshkov instability,单模RM 不稳定性,zh-CN
+single-mode Richtmyer–Meshkov instability,单模RM 不稳定性,zh-CN
+single-mode bubble,单模气泡,zh-CN
+single-mode classical Rayleigh-Taylor instability,单模经典RT 不稳定性,zh-CN
+single-mode interface,单模界面,zh-CN
+single-mode perturbation,单模扰动,zh-CN
+single-mode perturbation amplitude,单模扰动振幅,zh-CN
+single-mode perturbation evolution,单模扰动演化,zh-CN
+single-mode perturbation growth,单模扰动增长,zh-CN
+single-mode sinusoidal perturbation,单模正弦扰动,zh-CN
+single-phase multi-fluid mixing,单相多流体混合,zh-CN
+single-point,单点,zh-CN
+singlemode Richtmyer-Meshkov instability,单模RM 不稳定性,zh-CN
+sinusoidal initial perturbation,正弦初始扰动,zh-CN
+sinusoidal perturbation,正弦扰动,zh-CN
+sinusoidal rippled shock,正弦波纹激波,zh-CN
+sinusoidal shock,正弦激波,zh-CN
+sinusoidal surface,正弦表面,zh-CN
+skew-symmetric form,斜对称形式,zh-CN
+skewness,偏度,zh-CN
+skin depth,集肤深度,zh-CN
+skin friction,摩擦阻力,zh-CN
+skin friction coefficient,壁面摩擦系数,zh-CN
+slip velocity,滑移速度,zh-CN
+slipstream,滑移线,zh-CN
+slow bubble,慢气泡,zh-CN
+slow growth,缓慢增长,zh-CN
+smagorinsky model,Smagorinsky模型,zh-CN
+small scales,小尺度,zh-CN
+small-amplitude perturbation,小振幅扰动,zh-CN
+small-scale mixing,小尺度混合,zh-CN
+small-scale perturbation,小尺度扰动,zh-CN
+small-scale structure,小尺度结构,zh-CN
+smaller wavelength,较小波长,zh-CN
+smaller wavelength mode,短波长模态,zh-CN
+smooth density,光滑密度,zh-CN
+smooth density gradients,光滑密度梯度,zh-CN
+smooth surface,光滑表面,zh-CN
+smooth transition,平滑过渡,zh-CN
+so-called mixing transition,混合过渡,zh-CN
+soap bubble,肥皂泡,zh-CN
+solid surface,固体表面,zh-CN
+solid targets,固体靶,zh-CN
+solver,求解器,zh-CN
+sound waves,声波,zh-CN
+space plasma,空间等离子体,zh-CN
+space-time correlation,时空相关,zh-CN
+spanwise velocity,展向速度,zh-CN
+spanwise vorticity,展向涡量,zh-CN
+spatial,空间的,zh-CN
+spatial amplitude,空间振幅,zh-CN
+spatial gradient,空间梯度,zh-CN
+speci heat ratio,比热比,zh-CN
+species temperature,组分温度,zh-CN
+spectral density,谱密度,zh-CN
+spectral description of turbulence,湍流的谱描述,zh-CN
+spectral emissivity,谱发射率,zh-CN
+spectral energy,谱能量,zh-CN
+spectral radiation intensity,谱辐射强度,zh-CN
+spectral region,谱区,zh-CN
+spectral space,谱空间,zh-CN
+spectral thermal radiation intensity,谱热辐射强度,zh-CN
+spectral total opacity,谱总不透明度,zh-CN
+spectrum energy,谱能量,zh-CN
+spherical,球形,zh-CN
+spherical bubble,球形气泡,zh-CN
+spherical capsule,球形靶丸,zh-CN
+spherical converging shock waves,球面会聚激波,zh-CN
+spherical converging shocks,球形汇聚激波,zh-CN
+spherical shock,球面激波,zh-CN
+spherical shock waves,球面激波,zh-CN
+spherical surface,球面,zh-CN
+spike,尖钉,zh-CN
+spike amplitude,尖钉振幅,zh-CN
+spike development,尖钉发展,zh-CN
+spike evolution,尖钉演化,zh-CN
+spike fronts,尖钉前沿,zh-CN
+spike growth,尖钉增长,zh-CN
+spike growth rate,尖钉增长率,zh-CN
+spike region,尖钉区,zh-CN
+spike structures,尖钉结构,zh-CN
+spike velocity,尖钉速度,zh-CN
+stability analysis,稳定性分析,zh-CN
+stability of flow,流动稳定性,zh-CN
+stable converging shock,稳定会聚激波,zh-CN
+stable shock,稳定激波,zh-CN
+stagnation pressure,滞止压力,zh-CN
+standard pressure,标准压力,zh-CN
+standing shock,驻激波,zh-CN
+standing shock wave,驻激波,zh-CN
+standing waves,驻波,zh-CN
+stanton number,斯坦顿数,zh-CN
+static pressure,静压,zh-CN
+stationary flow,平稳流动,zh-CN
+statistical,统计的,zh-CN
+statistical analysis,统计方法,zh-CN
+statistical convergence,统计收敛性,zh-CN
+statistical stationarity,统计定常性,zh-CN
+statistical turbulence,统计湍流,zh-CN
+steady,稳态,zh-CN
+steady Rayleigh-Taylor mixing,统计稳态RT 混合,zh-CN
+steady flow,定常流动,zh-CN
+steady plane shock,定常平面激波,zh-CN
+steady shock,定常激波,zh-CN
+steady turbulence,定常湍流,zh-CN
+steeper density gradients,更陡的密度梯度,zh-CN
+stokes number,斯托克斯数,zh-CN
+straight,直的,zh-CN
+strain rate,应变率,zh-CN
+strain-rate fluctuations,应变率脉动,zh-CN
+straining,拉伸,zh-CN
+streamwise fluctuating velocity,流向脉动速度,zh-CN
+streamwise velocity,流向速度,zh-CN
+stress,应力,zh-CN
+stresses,应力,zh-CN
+strong incident shock,强入射激波,zh-CN
+strong magnetic fields,强磁场,zh-CN
+strong mixing,强混合,zh-CN
+strong shock,强激波,zh-CN
+strong shock limit,强激波极限,zh-CN
+strong shock waves,强激波,zh-CN
+strong shocks,强激波,zh-CN
+stronger shocks,更强激波,zh-CN
+strongly coupled plasmas,强耦合等离子体,zh-CN
+structure function scaling,结构函数的标度,zh-CN
+structure function scaling law,结构函数的标度律,zh-CN
+subfilter scales,亚滤波尺度,zh-CN
+subgrid scale,亚格子尺度,zh-CN
+subgrid scales,亚格子尺度,zh-CN
+subgrid-scale eddy viscosity,亚格子涡黏性,zh-CN
+subsequent growth,后续增长,zh-CN
+subsequent mixing,后续混合,zh-CN
+subsequent reshock,后续反射激波,zh-CN
+subsequent turbulent mixing,后续湍流混合,zh-CN
+subsonic,亚声速,zh-CN
+subsonic flow,亚声速流,zh-CN
+successive shock waves,连续激波,zh-CN
+successive shocks,连续激波,zh-CN
+successive-shock HED instability,连续激波高能量密度不稳定性,zh-CN
+summation by parts,分部求和,zh-CN
+superfluid dynamics,超流体动力学,zh-CN
+superfluid flow,超流流动,zh-CN
+supernova shock,超新星激波,zh-CN
+supernovae,超新星,zh-CN
+supersonic,超声速,zh-CN
+supersonic combustion,超声速燃烧,zh-CN
+supersonic flow,超声速流动,zh-CN
+suppress the instability,抑制不稳定性,zh-CN
+suppress the instability growth,抑制不稳定性增长,zh-CN
+suppresses the instability,抑制不稳定性,zh-CN
+surface,表面,zh-CN
+surface absorbs energy,表面吸收能量,zh-CN
+surface gravity waves,表面重力波,zh-CN
+surface integral,面积分,zh-CN
+surface layer,表面层,zh-CN
+surface perturbations,表面扰动,zh-CN
+surface roughness,表面粗糙度,zh-CN
+surface tension,表面张力,zh-CN
+surface tension coefficient,表面张力系数,zh-CN
+surface tension effects,表面张力效应,zh-CN
+surface velocity,表面速度,zh-CN
+surface waves,表面波,zh-CN
+surfaces,表面,zh-CN
+sweeps,扫过,zh-CN
+swirling strength,旋涡强度,zh-CN
+synchronized with the shock,与激波同步,zh-CN
+tail,尾巴,zh-CN
+tangential velocity,切向速度,zh-CN
+target surface,靶面,zh-CN
+temperature,温度,zh-CN
+temperature field,温度场,zh-CN
+temperature gradient,温度梯度,zh-CN
+temperature profiles,温度剖面,zh-CN
+temporal mixing,时间混合,zh-CN
+temporally developing,时间发展,zh-CN
+tension coefficient,张力系数,zh-CN
+tension effects,表面张力效应,zh-CN
+tensor,张量,zh-CN
+tensor analysis,张量分析,zh-CN
+terminal velocity,终端速度,zh-CN
+test filter,测试滤波器,zh-CN
+theory,理论,zh-CN
+theory for planar shock,平面激波理论,zh-CN
+theory for the growth,增长理论,zh-CN
+thermal conduction,热传导,zh-CN
+thermal conduction in fluids,流体中的热传导,zh-CN
+thermal diffusivity,热扩散率,zh-CN
+thermal instability,热不稳定性,zh-CN
+thermal plumes,热羽流,zh-CN
+thermal radiation,热辐射,zh-CN
+thermodynamic pressure,热力学压强,zh-CN
+thermodynamic quantities,热力学量,zh-CN
+thermodynamic relations,热力学关系,zh-CN
+thermodynamics,热力学,zh-CN
+thick,厚介质,zh-CN
+thick layer,厚层,zh-CN
+thickness,厚度,zh-CN
+thin boundary layer,薄边界层,zh-CN
+thin fluid layer,薄流体层,zh-CN
+thin layer,薄层,zh-CN
+thin uid layer,薄流体层,zh-CN
+three-dimensional Rayleigh Taylor instability,三维RT 不稳定性,zh-CN
+three-dimensional Richtmyer Meshkov instability,三维RM 不稳定性,zh-CN
+three-dimensional instability,三维不稳定性,zh-CN
+three-dimensional renormalization group bubble,三维重正化群气泡,zh-CN
+three-dimensional shock,三维激波,zh-CN
+three-dimensional shock bubble,三维激波气泡,zh-CN
+three-dimensional spectrum,三维谱,zh-CN
+three-dimensional turbulence,三维湍流,zh-CN
+three-shock,三激波,zh-CN
+threshold for mixing,混合阈值,zh-CN
+threshold for mixing transition,混合转捩阈值,zh-CN
+threshold for turbulent mixing,湍流混合阈值,zh-CN
+throughout the mixing,整个混合层内,zh-CN
+throughout the mixing layer,整个混合层内,zh-CN
+throughout the mixing region,整个混合区,zh-CN
+time after incident shock,入射激波后时间,zh-CN
+time after reshock,反射激波后时间,zh-CN
+time after shock,激波后时刻,zh-CN
+time after the shock,激波后时间,zh-CN
+time average,时间平均值,zh-CN
+time before reshock,反射激波前时间,zh-CN
+time scale,时间尺度,zh-CN
+time scale for mixing,混合时间尺度,zh-CN
+time since reshock,反射激波后时间,zh-CN
+time-dependent perturbation,时变扰动,zh-CN
+time-dependent transition,随时间变化的转变,zh-CN
+time-varying amplitude,随时间变化的振幅,zh-CN
+tions,脉动,zh-CN
+tip velocity,尖端速度,zh-CN
+top surface,上表面,zh-CN
+top-hat filter,顶帽滤波器,zh-CN
+toroidal shock,环形激波,zh-CN
+toroidal shock wave,环形激波,zh-CN
+total energy density,总能量密度,zh-CN
+total growth,总增长,zh-CN
+total growth rate,总增长率,zh-CN
+total perturbation,总扰动,zh-CN
+total pressure,总压,zh-CN
+towards turbulence,趋于湍流,zh-CN
+tracer layer,示踪层,zh-CN
+transfer function,传递函数,zh-CN
+transform,变换,zh-CN
+transform planar shock,平面激波转换,zh-CN
+transformed velocity,变换速度,zh-CN
+transition,转捩,zh-CN
+transition before reshock,反射激波前转捩,zh-CN
+transition criteria,转捩判据,zh-CN
+transition criterion,转捩判据,zh-CN
+transition layer,过渡层,zh-CN
+transition line,转换线,zh-CN
+transition region,过渡区,zh-CN
+transition to turbulence,向湍流转捩,zh-CN
+transitional boundary layer,转捩边界层,zh-CN
+transitional flow,转捩流动,zh-CN
+translational velocity,平移速度,zh-CN
+transmitted shock,透射激波,zh-CN
+transmitted shock wave,透射激波,zh-CN
+transverse derivatives,横向导数,zh-CN
+transverse field,横向磁场,zh-CN
+transverse field Richtmyer-Meshkov instability,横向场RM 不稳定性,zh-CN
+transverse magnetic field,横向磁场,zh-CN
+transverse shock,横向激波,zh-CN
+transverse shock waves,横向激波,zh-CN
+transverse velocity perturbation,横向速度扰动,zh-CN
+traversed the mixing layer,穿过混合层,zh-CN
+triadic interactions,三波相互作用,zh-CN
+triple,三波,zh-CN
+triple correlation,三阶相关,zh-CN
+triple point,三波点,zh-CN
+triple velocity correlation,三阶速度相关,zh-CN
+tripping,强制转捩,zh-CN
+true spectrum,真实谱,zh-CN
+turbulence,湍流,zh-CN
+turbulence energy,湍流能量,zh-CN
+turbulence energy spectrum,湍流能谱,zh-CN
+turbulence in shock-driven mixing,激波驱动混合中的湍流,zh-CN
+turbulence intensity,湍流强度,zh-CN
+turbulence limit,湍流极限,zh-CN
+turbulence mixing,湍流混合,zh-CN
+turbulence modeling,湍流建模,zh-CN
+turbulence models,湍流模型,zh-CN
+turbulence spectra,湍流谱,zh-CN
+turbulence statistics,湍流统计,zh-CN
+turbulence structures,湍流结构,zh-CN
+turbulence transition,湍流转捩,zh-CN
+turbulent,湍流的,zh-CN
+turbulent Rayleigh Taylor instability,湍流RT 不稳定性,zh-CN
+turbulent behavior,湍流行为,zh-CN
+turbulent boundary,湍流边界,zh-CN
+turbulent boundary layer,湍流边界层,zh-CN
+turbulent bubble breakup,湍流气泡破碎,zh-CN
+turbulent channel flow,湍流槽道流,zh-CN
+turbulent core,湍流核心区,zh-CN
+turbulent diffusion,湍流扩散,zh-CN
+turbulent diffusivity,湍流扩散率,zh-CN
+turbulent dissipation rate,湍流耗散率,zh-CN
+turbulent energy,湍流能量,zh-CN
+turbulent energy spectrum,湍流能谱,zh-CN
+turbulent enstrophy,湍流拟涡能,zh-CN
+turbulent field,湍流场,zh-CN
+turbulent flow,湍流,zh-CN
+turbulent flow fields,湍流流场,zh-CN
+turbulent gaseous mixing,湍流气体混合,zh-CN
+turbulent growth,湍流增长,zh-CN
+turbulent heat flux,湍流热通量,zh-CN
+turbulent kinetic,湍动能,zh-CN
+turbulent kinetic energy,湍动能,zh-CN
+turbulent kinetic energy (tke),湍动能,zh-CN
+turbulent kinetic energy spectra,湍动能谱,zh-CN
+turbulent kinetic energy spectrum,湍动能谱,zh-CN
+turbulent layer,湍流层,zh-CN
+turbulent layer after reshock,反射激波后湍流层,zh-CN
+turbulent length,湍流长度,zh-CN
+turbulent material mixing,湍流物质混合,zh-CN
+turbulent mixing,湍流混合,zh-CN
+turbulent mixing evolution,湍流混合演化,zh-CN
+turbulent mixing induced,湍流混合,zh-CN
+turbulent mixing layer,湍流混合层,zh-CN
+turbulent mixing transition,湍流混合转捩,zh-CN
+turbulent mixing widths,湍流混合宽度,zh-CN
+turbulent mixing zone,湍流混合区,zh-CN
+turbulent ows,湍流流动,zh-CN
+turbulent phase,湍流阶段,zh-CN
+turbulent regime,湍流区,zh-CN
+turbulent region,湍流区,zh-CN
+turbulent scaling,湍流标度律,zh-CN
+turbulent shear,湍流剪切,zh-CN
+turbulent shear flows,湍流剪切流,zh-CN
+turbulent shear layers,湍流剪切层,zh-CN
+turbulent spectra,湍流谱,zh-CN
+turbulent state,湍流状态,zh-CN
+turbulent structures,湍流结构,zh-CN
+turbulent time,湍流时间,zh-CN
+turbulent transition,湍流转捩,zh-CN
+turbulent velocity,湍流速度,zh-CN
+turbulent viscosity,湍流黏性,zh-CN
+two-dimensional Richtmyer–Meshkov instability,二维RM 不稳定性,zh-CN
+two-dimensional flow,二维流动,zh-CN
+two-dimensional mixing,二维混合,zh-CN
+two-dimensional mixing region,二维混合区,zh-CN
+two-dimensional multimode Richtmyer-Meshkov instability,二维多模RM 不稳定性,zh-CN
+two-dimensional shock,二维激波,zh-CN
+two-dimensional shock wave,二维激波,zh-CN
+two-dimensional turbulence,二维湍流,zh-CN
+two-dimensional velocity,二维速度,zh-CN
+two-equation models,两方程模型,zh-CN
+two-fluid turbulent mixing,双流体湍流混合,zh-CN
+two-length scale turbulence,双长度尺度湍流,zh-CN
+two-point,两点,zh-CN
+two-point autocorrelation,两点自相关,zh-CN
+two-point correlation,两点相关,zh-CN
+two-scale initial perturbation,双尺度初始扰动,zh-CN
+two-shock,两激波,zh-CN
+two-shock theory,两激波理论,zh-CN
+two-stream mixing,双流混合,zh-CN
+two-stream mixing layer,双流混合层,zh-CN
+uid mixing,流体混合,zh-CN
+uid region,流体区域,zh-CN
+ultrafast lasers,超快激光器,zh-CN
+undriven growth,无驱动增长,zh-CN
+uniform contact surface,均匀接触面,zh-CN
+uniform converging shock,均匀会聚激波,zh-CN
+uniform density,均匀密度,zh-CN
+uniform mean temperature,均匀平均温度,zh-CN
+uniform mean temperature gradient,均匀平均温度梯度,zh-CN
+uniform pressure,均匀压力,zh-CN
+uniform shock,均匀激波,zh-CN
+uniform velocity,均匀速度,zh-CN
+unit for velocity,速度单位,zh-CN
+universality,普适性,zh-CN
+unstable Richtmyer-Meshkov growth,RM 不稳定增长,zh-CN
+unstable density,不稳定密度,zh-CN
+unstable fluid layers,不稳定流体层,zh-CN
+unstable fluid mixing,不稳定流体混合,zh-CN
+unstable growth,不稳定增长,zh-CN
+unstable interfacial fluid mixing,不稳定界面流体混合,zh-CN
+unsteady flow,非定常流动,zh-CN
+unsteady shock,非定常激波,zh-CN
+unsupported shocks,无支撑激波,zh-CN
+untripped boundary layers,未强制转捩边界层,zh-CN
+upper surface,上表面,zh-CN
+upstream,上游,zh-CN
+upstream velocity,上游速度,zh-CN
+van driest damping function,van Driest阻尼函数,zh-CN
+vapor pressure,蒸气压,zh-CN
+variable density,变密度,zh-CN
+variable-density Rayleigh Taylor turbulence,变密度RT 湍流,zh-CN
+variable-density flow,变密度流动,zh-CN
+variable-density turbulence,变密度湍流,zh-CN
+variance spectra,方差谱,zh-CN
+varying density,变密度,zh-CN
+vector density,矢量密度,zh-CN
+vector field,矢量场,zh-CN
+vector velocity,矢量速度,zh-CN
+velocity,速度,zh-CN
+velocity components,速度分量,zh-CN
+velocity defect,速度亏损,zh-CN
+velocity defect law,速度亏损律,zh-CN
+velocity deficit,速度亏损,zh-CN
+velocity derivative,速度导数,zh-CN
+velocity directions,速度方向,zh-CN
+velocity eld,速度场,zh-CN
+velocity field,速度场,zh-CN
+velocity gradient,速度梯度,zh-CN
+velocity gradient correlation,速度梯度相关,zh-CN
+velocity gradient tensor,速度梯度张量,zh-CN
+velocity jump,速度跃变,zh-CN
+velocity measurements,速度测量,zh-CN
+velocity of motion,运动速度,zh-CN
+velocity of propagation,传播速度,zh-CN
+velocity of sound,声速,zh-CN
+velocity perturbation,速度扰动,zh-CN
+velocity power,速度功率谱,zh-CN
+velocity power spectra,速度功率谱,zh-CN
+velocity profile,速度剖面,zh-CN
+velocity ratio,速度比,zh-CN
+velocity scale,速度尺度,zh-CN
+velocity scalings,速度标度,zh-CN
+velocity spectra,速度谱,zh-CN
+velocity spectrum,速度谱,zh-CN
+velocity structure,速度结构,zh-CN
+velocity uctuations,速度脉动,zh-CN
+velocity vector,速度矢量,zh-CN
+velocity vector field,速度矢量场,zh-CN
+vertical annular diaphragmless shock,垂直环形无膜激波管,zh-CN
+vertical annular shock,垂直环形激波,zh-CN
+vertical diaphragmless shock,立式无膜激波管,zh-CN
+vertical shock,垂直激波,zh-CN
+vertical shock tube,竖直激波管,zh-CN
+vertical velocity,垂直速度,zh-CN
+vicinity,附近,zh-CN
+virtual origin,虚拟原点,zh-CN
+viscosity,黏度,zh-CN
+viscous,黏的,zh-CN
+viscous fluids,黏性流体,zh-CN
+viscous incompressible flow,粘性不可压缩流动,zh-CN
+viscous layer,黏性层,zh-CN
+viscous length scale,黏性长度尺度,zh-CN
+viscous shear layer,黏性剪切层,zh-CN
+viscous sublayer,黏性底层,zh-CN
+visualization,可视化,zh-CN
+von Neumann criterion,冯·诺伊曼判据,zh-CN
+von Neumann paradox,冯·诺伊曼悖论,zh-CN
+vortex generators,涡流发生器,zh-CN
+vortex identification,涡识别,zh-CN
+vortex reconnection,涡管重连,zh-CN
+vortex shedding,涡脱落,zh-CN
+vortex stretching,涡旋拉伸,zh-CN
+vorticity,涡量,zh-CN
+vorticity deposited,沉积涡量,zh-CN
+vorticity deposition,涡量沉积,zh-CN
+vorticity evolution,涡量演化,zh-CN
+vorticity field,涡量场,zh-CN
+vorticity fluctuations,涡量涨落,zh-CN
+vorticity model,涡量模型,zh-CN
+vorticity regions,涡量区,zh-CN
+vorticity spectra,涡量谱,zh-CN
+vorticity spectrum,涡量谱,zh-CN
+vorticity transport,涡量输运,zh-CN
+wake velocity,尾流速度,zh-CN
+wall boundary layer,壁面边界层,zh-CN
+wall region,壁面区,zh-CN
+wall temperature,壁温,zh-CN
+wall turbulence,壁湍流,zh-CN
+wall velocity,壁面速度,zh-CN
+wall-bounded shear flows,壁剪切湍流,zh-CN
+wall-bounded turbulent flows,壁湍流,zh-CN
+wandering point,游荡点,zh-CN
+water waves,水波,zh-CN
+wave amplitude,波幅,zh-CN
+wave configuration,间断结构,zh-CN
+wave front,波前,zh-CN
+wave mode,波模,zh-CN
+wave reflection,波反射,zh-CN
+wave reflections,波反射,zh-CN
+wave region,波区,zh-CN
+wave velocity,波速,zh-CN
+wavelength,波长,zh-CN
+wavelength mode,波长模态,zh-CN
+wavelength perturbations,波长扰动,zh-CN
+wavelength ratio,波长比,zh-CN
+wavelength structures,波长结构,zh-CN
+wavenumber modes,波数模态,zh-CN
+wavy contact surface,波状接触面,zh-CN
+weak incident shock,弱入射激波,zh-CN
+weak shock,弱激波,zh-CN
+weak shock limit,弱激波极限,zh-CN
+weak shock waves,弱激波,zh-CN
+weak waves,弱波,zh-CN
+weaker shock,弱激波,zh-CN
+weakly nonlinear,弱非线性,zh-CN
+wedge surface,楔表面,zh-CN
+whole perturbation,整体扰动,zh-CN
+width amplitude,宽度振幅,zh-CN
+width growth,宽度增长,zh-CN
+width growth rate,宽度增长率,zh-CN
+wind farm,风电场,zh-CN
+wind turbine,风力机,zh-CN
+windowing,加窗,zh-CN
+x-ray conversion of laser light,激光束转换为X射线,zh-CN
+z-pinches,乙箍缩,zh-CN
+zero gradient,零梯度,zh-CN
+zero gradient boundary,零梯度边界,zh-CN
+zero pressure,零压,zh-CN
+zero viscosity,零黏性,zh-CN
+zero-equation models,零方程模型,zh-CN
+zero-pressure-gradient boundary layers,零压力梯度边界层,zh-CN
+multimode,多模,zh-CN
+multi-mode,多模,zh-CN
+multimodal,多模,zh-CN
+mono-mode,单模,zh-CN
+non-multi-mode,非多模,zh-CN
+multimode instability,多模不稳定性,zh-CN
+multimode instabilities,多模不稳定性,zh-CN
+multi-mode instability,多模不稳定性,zh-CN
+multi-mode instabilities,多模不稳定性,zh-CN
+single-mode instability,单模不稳定性,zh-CN
+single-mode instabilities,单模不稳定性,zh-CN
+single-mode RTI,单模RTI,zh-CN
+multi-mode RMI,多模RMI,zh-CN
