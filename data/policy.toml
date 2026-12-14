@@ -1,0 +1,90 @@
+# 术语策略：优先级高于 glossary.csv。
+# 改完这里运行 python scripts/apply_policy.py 重新生成 assets/glossary.csv。
+
+[style]
+# 拉丁缩写与中文之间保留一个空格：RM 不稳定性、RMI 增长
+latin_cjk_space = true
+# 数字与公式里的小数点必须是英文句点，不能写成中文句号
+decimal_point = true
+# 书名页、目录和章节标题里，三大不稳定性保留英文原名，不译成中文
+title_english_names = true
+
+# 三大不稳定性的统一命名：首次出现给全称+缩写，之后只用缩写。
+[[naming]]
+abbr = "RT"
+full_en = "Rayleigh–Taylor"
+full_zh = "瑞利-泰勒"
+first = "瑞利-泰勒（RT）不稳定性"
+short = "RT 不稳定性"
+
+[[naming]]
+abbr = "RM"
+full_en = "Richtmyer–Meshkov"
+full_zh = ""
+first = "Richtmyer–Meshkov（RM）不稳定性"
+short = "RM 不稳定性"
+
+[[naming]]
+abbr = "KH"
+full_en = "Kelvin–Helmholtz"
+full_zh = "开尔文-亥姆霍兹"
+first = "开尔文-亥姆霍兹（KH）不稳定性"
+short = "KH 不稳定性"
+
+# 原文已用这些缩写时原样保留，不改写成基础缩写。
+[keep]
+abbrev = ["RTI", "RMI", "KHI"]
+
+# 固定译名：术语表里同名词条必须与之一致。
+[fixed]
+"atwood number" = "阿特伍德数"
+"atwood ratio" = "阿特伍德比"
+"reshock" = "反射激波"
+"reflected shock" = "反射激波"
+"spike" = "尖钉"
+"bubble" = "气泡"
+"shock" = "激波"
+
+# 禁用译法 → 规范写法。译文里出现左列即判违规。
+[forbidden]
+"再激波" = "反射激波"
+"再冲击" = "反射激波"
+"二次激波" = "反射激波"
+"冲击波" = "激波"
+"里希特迈耶-梅什科夫" = "RM"
+"里奇迈尔-梅什科夫" = "RM"
+"里克特迈尔-梅什科夫" = "RM"
+"里希特迈耶一缅希柯夫" = "RM"
+"雷利-泰勒" = "RT"
+"凯尔文-亥姆霍兹" = "KH"
+"单模态" = "单模"
+"多模态" = "多模"
+
+# 通用词：译法随语境变化，或上游抽取有误。不注入提示词，也不参与术语检查。
+# 依据：本书 529 页译文里这些词条的命中率与缺失率统计，加上人工复核。
+[generic]
+words = [
+  # 抽取残片与明显错误
+  "tions", "velocity uctuations", "shockwavereflectionphenomena",
+  "plane", "incident", "z-pinches", "covid-19",
+  # 名词：译法随语境变化
+  "mode", "equations", "phase", "ratio", "configuration", "characteristics",
+  "dispersion", "continuum", "thick", "figures", "region", "range", "properties",
+  "function", "effects", "factor", "measure", "measurement", "convergence",
+  "critical", "secondary", "steady", "surface", "surfaces", "tail", "theory",
+  "transform", "triple", "upstream", "vicinity", "contact", "correlation",
+  "decay", "decomposition", "delay", "derivative", "equilibrium", "experiment",
+  "resolution", "rotation", "scalar", "scales", "separation", "simulation",
+  "sweeps", "commutation", "reflected", "reflecting", "reflection", "reflections",
+  "viscosity", "diffusivity", "eddies", "fluctuations", "transition", "constant",
+  # 形容词与分词：强加译法容易出错
+  "turbulent", "viscous", "statistical", "spatial", "dimensional", "explicit",
+  "negligible", "obtained", "straight", "homogeneous", "conditional", "compensated",
+  "filtered", "longitudinal", "inertial", "molecular", "regular", "cross-sectional",
+  "cross-stream", "straining", "oblique", "convective", "discrete", "experimental",
+  "experimentally", "inviscid",
+]
+
+# 单次请求注入的术语上限（按词长降序），超出部分丢弃。
+[limits]
+max_terms = 30
